@@ -164,7 +164,9 @@
       <button type="button" onclick="alternarMenuMovil(); consultarWhatsappGeneral();" class="block w-full text-left py-1.5 text-[#0B0B0B] font-semibold uppercase tracking-[0.2em]">Contactar por WhatsApp</button>
     </div>
   </header>
-<!-- =========================================================================
+
+
+  <!-- =========================================================================
        SECCIÓN 2: HERO EDITORIAL CENTRADO SOBRE BLANCO PURO
   ========================================================================== -->
   <section class="bg-white border-b border-[#E8E8E6] py-20 sm:py-28 lg:py-32 px-4 sm:px-6">
@@ -305,8 +307,7 @@
   </section>
 
 
-  <!--
-=========================================================================
+  <!-- =========================================================================
        SECCIÓN 5: GUÍA DE TALLAS EN CENTÍMETROS (CAMISETAS, SUDADERAS Y NO-GI)
   ========================================================================== -->
   <section id="guia-tallas" class="bg-[#F6F6F5] border-y border-[#E8E8E6] py-20 sm:py-24">
@@ -389,7 +390,9 @@
       </div>
     </div>
   </section>
-<!-- =========================================================================
+
+
+  <!-- =========================================================================
        SECCIÓN 6: PIE DE PÁGINA MINIMALISTA Y MODALES LEGALES (ESPAÑA)
   ========================================================================== -->
   <footer class="bg-white pt-16 pb-12 text-xs text-[#666666]">
@@ -744,7 +747,9 @@
         }
       }
     ];
-/* =========================================================================
+
+
+    /* =========================================================================
        3. TEXTOS LEGALES (NORMATIVA ESPAÑOLA — RELLENA TUS DATOS ENTRE CORCHETES)
     ========================================================================= */
     const TEXTOS_LEGALES = {
