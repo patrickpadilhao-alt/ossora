@@ -15,9 +15,6 @@
   <script src="https://cdn.tailwindcss.com"></script>
 
   <style>
-    /* =========================================================================
-       ESTÉTICA EDITORIAL OSSORA (BLANCO PURO + NEGRO INTENSO)
-    ========================================================================= */
     :root {
       --bg-blanco: #FFFFFF;
       --bg-suave: #F6F6F5;
@@ -49,7 +46,6 @@
       font-family: 'JetBrains Mono', monospace;
     }
 
-    /* Marco vertical en proporción exacta 4:5 para las fotos de cada prenda */
     .marco-4-5 {
       aspect-ratio: 4 / 5;
       position: relative;
@@ -65,7 +61,6 @@
       transform: scale(1.02);
     }
 
-    /* Barra de desplazamiento minimalista */
     ::-webkit-scrollbar { width: 5px; }
     ::-webkit-scrollbar-track { background: #FFFFFF; }
     ::-webkit-scrollbar-thumb { background: #D8D8D6; }
@@ -75,50 +70,39 @@
 <body class="bg-white text-[#0B0B0B] selection:bg-[#0B0B0B] selection:text-white overflow-x-hidden">
 
   <!-- =========================================================================
-       LOGOTIPO VECTORIAL SVG DE OSSORA (MÁXIMA NITIDEZ)
-       Nota: Se oculta con dimensiones 0x0 (sin display:none) para que funcione
-       en todos los navegadores, incluidos Safari e iPhone.
+       LOGOTIPO VECTORIAL SVG DE OSSORA (COMPATIBLE CON SAFARI / IPHONE)
   ========================================================================== -->
   <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden;" aria-hidden="true" shape-rendering="geometricPrecision">
     <symbol id="ossora-monogram" viewBox="0 0 240 240">
-      <!-- Cuatro arcos interiores formando la 'O' oculta en dorado cálido -->
       <circle cx="120" cy="120" r="68" fill="none" stroke="#B58E43" stroke-width="6.5" stroke-dasharray="58 48.8" stroke-dashoffset="29" stroke-linecap="round"/>
 
-      <!-- 'S' horizontal envolvente -->
       <path d="M 172 78 H 84 C 63 78 52 90 52 105 C 52 120 64 128 86 133 L 154 148 C 176 153 188 161 188 176 C 188 191 177 203 156 203 H 68"
             fill="none" stroke="#FFFFFF" stroke-width="32" stroke-linecap="butt" stroke-linejoin="round"/>
       <path d="M 172 78 H 84 C 63 78 52 90 52 105 C 52 120 64 128 86 133 L 154 148 C 176 153 188 161 188 176 C 188 191 177 203 156 203 H 68"
             fill="none" stroke="#0B0B0B" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/>
 
-      <!-- 'S' vertical centrada con cortes limpios en blanco -->
       <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178"
             fill="none" stroke="#FFFFFF" stroke-width="31" stroke-linecap="round"/>
       <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178"
             fill="none" stroke="#0B0B0B" stroke-width="18" stroke-linecap="round"/>
 
-      <!-- Cruce superior trenzado -->
       <path d="M 84 78 H 138" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="butt"/>
       <path d="M 84 78 H 138" fill="none" stroke="#0B0B0B" stroke-width="18" stroke-linecap="butt"/>
 
-      <!-- Sello hanko cuadrado en rojo bermellón con el kanji '空' -->
       <rect x="178" y="180" width="34" height="34" rx="3" fill="#FFFFFF" stroke="#B8292F" stroke-width="2.8"/>
       <text x="195" y="204" fill="#B8292F" font-size="21" font-weight="700" text-anchor="middle" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic Pro', sans-serif">空</text>
     </symbol>
 
-    <!-- Icono WhatsApp -->
     <symbol id="icono-whatsapp" viewBox="0 0 24 24">
       <path fill="currentColor" d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.474 1.328 4.988L2 22l5.184-1.359a9.926 9.926 0 0 0 4.847 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.915 9.915 0 0 0 19.08 4.92 9.908 9.908 0 0 0 12.031 2zm5.822 14.277c-.246.693-1.428 1.325-1.988 1.409-.513.077-1.162.109-1.876-.118-.434-.138-.991-.323-1.705-.631-3.001-1.296-4.961-4.316-5.111-4.516-.15-.2-1.221-1.624-1.221-3.098 0-1.474.772-2.198 1.046-2.498.274-.3.598-.375.798-.375.199 0 .399.002.573.01.184.009.431-.07.674.514.249.599.848 2.073.923 2.223.075.15.125.325.025.525-.1.2-.15.325-.299.5-.15.175-.315.391-.449.525-.15.15-.306.312-.131.612.175.3.776 1.28 1.666 2.073 1.145 1.021 2.11 1.337 2.41 1.487.299.15.474.125.649-.075.175-.2.748-.874.948-1.174.199-.3.399-.25.673-.15.275.1 1.746.824 2.046.974.299.15.499.225.573.35.075.124.075.724-.171 1.417z"/>
     </symbol>
   </svg>
-
 
   <!-- =========================================================================
        1. CABECERA SUPERIOR MINIMALISTA
   ========================================================================== -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#E8E8E6]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between">
-      
-      <!-- Logo OSSORA -->
       <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
         <svg viewBox="0 0 240 240" class="w-10 h-10 transition-transform duration-300 group-hover:scale-105" aria-label="OSSORA Monograma">
           <use href="#ossora-monogram"></use>
@@ -129,14 +113,12 @@
         </div>
       </a>
 
-      <!-- Navegación -->
       <nav class="hidden md:flex items-center gap-9 text-[11px] uppercase tracking-[0.2em] text-[#666666] font-medium">
         <a href="#marca" class="hover:text-[#0B0B0B] transition-colors">La Marca</a>
         <a href="#coleccion" class="hover:text-[#0B0B0B] transition-colors">Colección</a>
         <a href="#guia-tallas" class="hover:text-[#0B0B0B] transition-colors">Guía de Tallas</a>
       </nav>
 
-      <!-- Botón WhatsApp + Consulta múltiple -->
       <div class="flex items-center gap-2.5 sm:gap-3">
         <button type="button" onclick="consultarWhatsappGeneral()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 border border-[#E8E8E6] hover:border-[#0B0B0B] text-[11px] uppercase tracking-[0.16em] font-medium text-[#0B0B0B] transition-colors">
           <svg viewBox="0 0 24 24" class="w-3.5 h-3.5"><use href="#icono-whatsapp"></use></svg>
@@ -156,7 +138,6 @@
       </div>
     </div>
 
-    <!-- Menú móvil -->
     <div id="menu-movil" class="hidden md:hidden bg-white border-b border-[#E8E8E6] px-6 py-5 space-y-3.5 text-xs uppercase tracking-[0.2em] text-[#666666]">
       <a href="#marca" onclick="alternarMenuMovil()" class="block py-1.5 hover:text-[#0B0B0B]">La Marca</a>
       <a href="#coleccion" onclick="alternarMenuMovil()" class="block py-1.5 hover:text-[#0B0B0B]">Colección</a>
@@ -165,13 +146,11 @@
     </div>
   </header>
 
-
   <!-- =========================================================================
-       2. PORTADA PRINCIPAL (HERO EDITORIAL SOBRE BLANCO PURO)
+       2. PORTADA PRINCIPAL
   ========================================================================== -->
   <section class="bg-white border-b border-[#E8E8E6] py-20 sm:py-28 lg:py-32 px-4 sm:px-6">
     <div class="max-w-3xl mx-auto text-center flex flex-col items-center">
-      
       <svg viewBox="0 0 240 240" class="w-24 h-24 sm:w-28 sm:h-28 mb-6" aria-label="OSSORA Emblema Principal">
         <use href="#ossora-monogram"></use>
       </svg>
@@ -205,13 +184,11 @@
     </div>
   </section>
 
-
   <!-- =========================================================================
-       3. LA MARCA (IDENTIDAD Y CONSTRUCCIÓN)
+       3. LA MARCA
   ========================================================================== -->
   <section id="marca" class="bg-[#F6F6F5] border-b border-[#E8E8E6] py-20 sm:py-28">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
-      
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 pb-16 border-b border-[#E8E8E6]">
         <div class="lg:col-span-5">
           <span class="font-tecnica text-[11px] uppercase tracking-[0.2em] text-[#666666] block">01 // LA MARCA</span>
@@ -272,9 +249,8 @@
     </div>
   </section>
 
-
   <!-- =========================================================================
-       4. CATÁLOGO 'DROP 01' (4 CAMISETAS + 2 SUDADERAS + 1 CONJUNTO NO-GI)
+       4. CATÁLOGO 'DROP 01'
   ========================================================================== -->
   <section id="coleccion" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
     <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 pb-8 border-b border-[#E8E8E6]">
@@ -287,13 +263,11 @@
       </p>
     </div>
 
-    <!-- Aquí se dibujan automáticamente las 7 prendas configuradas abajo -->
     <div id="grid-productos" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10"></div>
   </section>
 
-
   <!-- =========================================================================
-       5. GUÍA DE TALLAS EN CENTÍMETROS
+       5. GUÍA DE TALLAS
   ========================================================================== -->
   <section id="guia-tallas" class="bg-[#F6F6F5] border-y border-[#E8E8E6] py-20 sm:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
@@ -371,9 +345,8 @@
     </div>
   </section>
 
-
   <!-- =========================================================================
-       6. PIE DE PÁGINA Y ENLACES LEGALES (ESPAÑA)
+       6. PIE DE PÁGINA
   ========================================================================== -->
   <footer class="bg-white pt-16 pb-12 text-xs text-[#666666]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
@@ -407,13 +380,11 @@
     </div>
   </footer>
 
-
   <!-- Botón flotante WhatsApp -->
   <button type="button" onclick="consultarWhatsappGeneral()" class="fixed bottom-6 right-6 z-40 bg-[#0B0B0B] hover:bg-[#222222] text-white px-5 py-3.5 shadow-lg border border-white/10 flex items-center gap-2.5 transition-all duration-300 group" aria-label="Contactar por WhatsApp">
     <svg viewBox="0 0 24 24" class="w-4 h-4 text-white transition-transform group-hover:scale-110"><use href="#icono-whatsapp"></use></svg>
     <span class="font-titulo text-[11px] font-semibold uppercase tracking-[0.18em] hidden sm:inline">WhatsApp</span>
   </button>
-
 
   <!-- Panel lateral de Consulta Múltiple -->
   <div id="fondo-consulta" onclick="alternarPanelConsulta()" class="fixed inset-0 bg-black/40 backdrop-blur-sm z-50 hidden"></div>
@@ -445,7 +416,6 @@
     </div>
   </aside>
 
-
   <!-- Visor Lightbox a pantalla completa -->
   <div id="modal-lightbox" class="fixed inset-0 z-50 hidden bg-white/98 backdrop-blur-md flex-col justify-between p-4 sm:p-8">
     <div class="max-w-6xl w-full mx-auto flex items-center justify-between border-b border-[#E8E8E6] pb-4">
@@ -471,7 +441,6 @@
     <div id="lightbox-miniaturas" class="max-w-md w-full mx-auto flex items-center justify-center gap-2.5 pt-2"></div>
   </div>
 
-
   <!-- Modal Textos Legales -->
   <div id="modal-legal" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-sm items-center justify-center p-4">
     <div class="bg-white border border-[#E8E8E6] max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
@@ -490,18 +459,11 @@
     </div>
   </div>
 
-
   <!-- =========================================================================
-       =========================================================================
-       ZONA EDITABLE POR TI (SOLO TIENES QUE TOCAR ESTOS 3 BLOQUES)
-       =========================================================================
-       ========================================================================= -->
+       ZONA EDITABLE POR TI (3 BLOQUES)
+  ========================================================================== -->
   <script>
-    /* -------------------------------------------------------------------------
-       BLOQUE A: TU WHATSAPP, INSTAGRAM Y SUBTÍTULO
-       - Pon tu teléfono con el 34 delante y SIN espacios ni símbolo +
-         Ejemplo: "34612345678"
-    ------------------------------------------------------------------------- */
+    /* BLOQUE A: TU WHATSAPP E INSTAGRAM */
     const CONFIGURACION = {
       telefonoWhatsapp: "34692720685",
       subtituloMarca: "BRAZILIAN JIU-JITSU",
@@ -509,24 +471,8 @@
       mensajeGeneral: "Hola OSSORA, me gustaría consultar disponibilidad y tallas del Drop 01."
     };
 
-
-    /* -------------------------------------------------------------------------
-       BLOQUE B: TUS 7 PRENDAS (4 CAMISETAS + 2 SUDADERAS + 1 CONJUNTO NO-GI)
-       CÓMO PONER TUS FOTOS (4 O 5 FOTOS VERTICALES 4:5 POR PRENDA):
-       1. Crea una carpeta llamada "fotos" al lado de este archivo index.html.
-       2. Mete tus imágenes dentro de "fotos" (ejemplo: camiseta1-1.jpg).
-       3. Escribe la ruta dentro de las comillas de 'fotos':
-          fotos: [
-            "fotos/camiseta1-1.jpg",
-            "fotos/camiseta1-2.jpg",
-            "fotos/camiseta1-3.jpg",
-            "fotos/camiseta1-4.jpg",
-            "fotos/camiseta1-5.jpg"
-          ]
-       * Mientras estén vacías "", se verán los bocetos limpios de estudio.
-    ------------------------------------------------------------------------- */
+    /* BLOQUE B: TUS 7 PRENDAS (4 CAMISETAS + 2 SUDADERAS + 1 CONJUNTO NO-GI) */
     const PRENDAS = [
-      // 1. CAMISETA 01
       {
         id: "camiseta-01",
         etiqueta: "01 / CAMISETA",
@@ -539,16 +485,8 @@
         colorLogo: "#FFFFFF",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Corte relajado de hombro caído con cuello canalé ancho de 2,8 cm y monograma OSSORA estampado en alta densidad.",
-        fotos: [
-          "", // Foto 1 (Frontal)
-          "", // Foto 2 (Espalda)
-          "", // Foto 3 (Detalle tejido)
-          "", // Foto 4 (Detalle logo)
-          ""  // Foto 5 (Etiqueta / Puesta)
-        ]
+        fotos: ["", "", "", "", ""]
       },
-
-      // 2. CAMISETA 02
       {
         id: "camiseta-02",
         etiqueta: "02 / CAMISETA",
@@ -561,16 +499,8 @@
         colorLogo: "#0B0B0B",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Tejido opaco de alto gramaje sin transparencia, pre-encogido en lavadero y acabado suave al tacto.",
-        fotos: [
-          "", // Foto 1
-          "", // Foto 2
-          "", // Foto 3
-          "", // Foto 4
-          ""  // Foto 5
-        ]
+        fotos: ["", "", "", "", ""]
       },
-
-      // 3. CAMISETA 03
       {
         id: "camiseta-03",
         etiqueta: "03 / CAMISETA",
@@ -583,16 +513,8 @@
         colorLogo: "#FFFFFF",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Patronaje boxy ligeramente más corto de largo con caída estructurada y sello hanko en contraste.",
-        fotos: [
-          "", // Foto 1
-          "", // Foto 2
-          "", // Foto 3
-          "", // Foto 4
-          ""  // Foto 5
-        ]
+        fotos: ["", "", "", "", ""]
       },
-
-      // 4. CAMISETA 04
       {
         id: "camiseta-04",
         etiqueta: "04 / CAMISETA",
@@ -605,16 +527,8 @@
         colorLogo: "#0B0B0B",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Versión en blanco natural con doble pespunte en mangas y bajo para conservar la estructura lavado tras lavado.",
-        fotos: [
-          "", // Foto 1
-          "", // Foto 2
-          "", // Foto 3
-          "", // Foto 4
-          ""  // Foto 5
-        ]
+        fotos: ["", "", "", "", ""]
       },
-
-      // 5. SUDADERA 01
       {
         id: "sudadera-01",
         etiqueta: "05 / SUDADERA",
@@ -627,16 +541,8 @@
         colorLogo: "#FFFFFF",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Capucha de doble capa sin cordones para un perfil limpio, bolsillo canguro reforzado y monograma bordado en relieve.",
-        fotos: [
-          "", // Foto 1
-          "", // Foto 2
-          "", // Foto 3
-          "", // Foto 4
-          ""  // Foto 5
-        ]
+        fotos: ["", "", "", "", ""]
       },
-
-      // 6. SUDADERA 02
       {
         id: "sudadera-02",
         etiqueta: "06 / SUDADERA",
@@ -649,16 +555,8 @@
         colorLogo: "#0B0B0B",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Felpa americana de 480 gramos con interior sin perchar, puños elásticos de alta recuperación y caída estructurada.",
-        fotos: [
-          "", // Foto 1
-          "", // Foto 2
-          "", // Foto 3
-          "", // Foto 4
-          ""  // Foto 5
-        ]
+        fotos: ["", "", "", "", ""]
       },
-
-      // 7. CONJUNTO NO-GI
       {
         id: "conjunto-nogi-01",
         etiqueta: "07 / CONJUNTO NO-GI",
@@ -671,21 +569,11 @@
         colorLogo: "#FFFFFF",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Conjunto completo para grappling: rashguard de compresión con banda interior de silicona antideslizante y short técnico sin bolsillos ni piezas metálicas.",
-        fotos: [
-          "", // Foto 1
-          "", // Foto 2
-          "", // Foto 3
-          "", // Foto 4
-          ""  // Foto 5
-        ]
+        fotos: ["", "", "", "", ""]
       }
     ];
 
-
-    /* -------------------------------------------------------------------------
-       BLOQUE C: TUS DATOS LEGALES PARA ESPAÑA
-       Solo rellena los 4 campos de texto entre comillas antes de publicar.
-    ------------------------------------------------------------------------- */
+    /* BLOQUE C: TUS DATOS LEGALES */
     const DATOS_LEGALES = {
       titular: "Tu Nombre y Apellidos (o Razón Social)",
       nif: "Tu NIF o CIF",
@@ -693,10 +581,7 @@
       email: "tuemail@ossora.es"
     };
 
-
-    /* =========================================================================
-       MOTOR INTERNO DE LA WEB (NO NECESITAS MODIFICAR NADA DE AQUÍ PARA ABAJO)
-    ========================================================================= */
+    /* MOTOR INTERNO */
     const fotoActualPorPrenda = {};
     const tallaPorPrenda = {};
     let bolsaConsulta = [];
@@ -718,7 +603,6 @@
       pintarConsulta();
     });
 
-    // Dibuja un boceto vectorial de estudio limpio en proporción 4:5 si no hay foto real
     function generarBocetoEstudio(prenda, vistaIdx) {
       const nombresVista = [
         "01 · VISTA FRONTAL",
@@ -792,7 +676,6 @@
       `;
     }
 
-    // Si una imagen no existe aún en la carpeta, la sustituye automáticamente por el boceto
     function reemplazarPorEstudio(imgElemento, prendaId, vistaIdx) {
       const prenda = PRENDAS.find((p) => p.id === prendaId);
       if (prenda && imgElemento) {
@@ -800,7 +683,6 @@
       }
     }
 
-    // Devuelve el HTML de una foto (imagen real si tiene ruta, o boceto si está vacía)
     function obtenerHTMLVista(prenda, vistaIdx, esMiniatura) {
       const ruta = prenda.fotos && prenda.fotos[vistaIdx] ? prenda.fotos[vistaIdx].trim() : "";
       if (ruta !== "") {
@@ -810,7 +692,6 @@
       return generarBocetoEstudio(prenda, vistaIdx);
     }
 
-    // Dibuja las 7 tarjetas en la página
     function pintarCatalogo() {
       const contenedor = document.getElementById("grid-productos");
       contenedor.innerHTML = PRENDAS.map((prenda) => {
@@ -936,7 +817,6 @@
       });
     }
 
-    // Funciones de WhatsApp
     function abrirWhatsapp(texto) {
       const telefono = CONFIGURACION.telefonoWhatsapp.replace(/\D/g, "");
       const url = "https://wa.me/" + telefono + "?text=" + encodeURIComponent(texto);
@@ -959,7 +839,6 @@
       abrirWhatsapp(texto);
     }
 
-    // Consulta múltiple
     function agregarConsulta(prendaId) {
       const prenda = PRENDAS.find((p) => p.id === prendaId);
       if (!prenda) return;
@@ -1047,7 +926,6 @@
       document.getElementById("menu-movil").classList.toggle("hidden");
     }
 
-    // Lightbox a pantalla completa
     function abrirLightbox(prendaId) {
       const prenda = PRENDAS.find((p) => p.id === prendaId);
       if (!prenda) return;
@@ -1086,7 +964,6 @@
       `).join("");
     }
 
-    // Textos legales construidos automáticamente desde DATOS_LEGALES
     function abrirModalLegal(tipo) {
       const tituloEl = document.getElementById("legal-titulo");
       const cuerpoEl = document.getElementById("legal-cuerpo");
