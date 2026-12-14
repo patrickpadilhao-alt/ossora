@@ -465,7 +465,7 @@
   <script>
     /* BLOQUE A: TU WHATSAPP E INSTAGRAM */
     const CONFIGURACION = {
-      telefonoWhatsapp: "34692720685",
+      telefonoWhatsapp: "34600000000",
       subtituloMarca: "BRAZILIAN JIU-JITSU",
       instagramUrl: "https://instagram.com/",
       mensajeGeneral: "Hola OSSORA, me gustaría consultar disponibilidad y tallas del Drop 01."
