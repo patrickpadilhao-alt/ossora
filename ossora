@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OSSORA — Brazilian Jiu-Jitsu &amp; Apparel</title>
+  <title>OSSORA — Brazilian Jiu-Jitsu</title>
   <meta name="description" content="OSSORA: Nacida en el tatami. Pensada para permanecer. Prendas de alto gramaje para Brazilian Jiu-Jitsu y uso diario.">
 
   <!-- Tipografías Google Fonts: Plus Jakarta Sans (Títulos), Inter (Cuerpo) y JetBrains Mono (Datos técnicos) -->
@@ -16,7 +16,7 @@
 
   <style>
     /* =========================================================================
-       VARIABLES DE COLOR Y ESTÉTICA EDITORIAL (BLANCO PURO + NEGRO INTENSO)
+       ESTÉTICA EDITORIAL OSSORA (BLANCO PURO + NEGRO INTENSO)
     ========================================================================= */
     :root {
       --bg-blanco: #FFFFFF;
@@ -49,7 +49,7 @@
       font-family: 'JetBrains Mono', monospace;
     }
 
-    /* Marco vertical en proporción 4:5 para las fotos de cada prenda */
+    /* Marco vertical en proporción exacta 4:5 para las fotos de cada prenda */
     .marco-4-5 {
       aspect-ratio: 4 / 5;
       position: relative;
@@ -58,7 +58,7 @@
     }
 
     .marco-4-5 .vista-activa {
-      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .marco-4-5:hover .vista-activa {
@@ -75,13 +75,13 @@
 <body class="bg-white text-[#0B0B0B] selection:bg-[#0B0B0B] selection:text-white overflow-x-hidden">
 
   <!-- =========================================================================
-       DEFINICIÓN VECTORIAL SVG DEL LOGO DE OSSORA (MÁXIMA NITIDEZ)
-       Se reutiliza automáticamente en la cabecera, el Hero, el pie de página
-       y estampado en las ilustraciones de respaldo de las prendas.
+       LOGOTIPO VECTORIAL SVG DE OSSORA (MÁXIMA NITIDEZ)
+       Nota: Se oculta con dimensiones 0x0 (sin display:none) para que funcione
+       en todos los navegadores, incluidos Safari e iPhone.
   ========================================================================== -->
-  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true" shape-rendering="geometricPrecision">
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden;" aria-hidden="true" shape-rendering="geometricPrecision">
     <symbol id="ossora-monogram" viewBox="0 0 240 240">
-      <!-- Cuatro arcos interiores formando la 'O' oculta en dorado cálido (#B58E43) -->
+      <!-- Cuatro arcos interiores formando la 'O' oculta en dorado cálido -->
       <circle cx="120" cy="120" r="68" fill="none" stroke="#B58E43" stroke-width="6.5" stroke-dasharray="58 48.8" stroke-dashoffset="29" stroke-linecap="round"/>
 
       <!-- 'S' horizontal envolvente -->
@@ -90,7 +90,7 @@
       <path d="M 172 78 H 84 C 63 78 52 90 52 105 C 52 120 64 128 86 133 L 154 148 C 176 153 188 161 188 176 C 188 191 177 203 156 203 H 68"
             fill="none" stroke="#0B0B0B" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/>
 
-      <!-- 'S' vertical centrada con cortes limpios en blanco puro -->
+      <!-- 'S' vertical centrada con cortes limpios en blanco -->
       <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178"
             fill="none" stroke="#FFFFFF" stroke-width="31" stroke-linecap="round"/>
       <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178"
@@ -100,12 +100,12 @@
       <path d="M 84 78 H 138" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="butt"/>
       <path d="M 84 78 H 138" fill="none" stroke="#0B0B0B" stroke-width="18" stroke-linecap="butt"/>
 
-      <!-- Sello hanko cuadrado en rojo bermellón (#B8292F) con el kanji '空' -->
+      <!-- Sello hanko cuadrado en rojo bermellón con el kanji '空' -->
       <rect x="178" y="180" width="34" height="34" rx="3" fill="#FFFFFF" stroke="#B8292F" stroke-width="2.8"/>
       <text x="195" y="204" fill="#B8292F" font-size="21" font-weight="700" text-anchor="middle" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic Pro', sans-serif">空</text>
     </symbol>
 
-    <!-- Icono vectorial de WhatsApp -->
+    <!-- Icono WhatsApp -->
     <symbol id="icono-whatsapp" viewBox="0 0 24 24">
       <path fill="currentColor" d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.474 1.328 4.988L2 22l5.184-1.359a9.926 9.926 0 0 0 4.847 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.915 9.915 0 0 0 19.08 4.92 9.908 9.908 0 0 0 12.031 2zm5.822 14.277c-.246.693-1.428 1.325-1.988 1.409-.513.077-1.162.109-1.876-.118-.434-.138-.991-.323-1.705-.631-3.001-1.296-4.961-4.316-5.111-4.516-.15-.2-1.221-1.624-1.221-3.098 0-1.474.772-2.198 1.046-2.498.274-.3.598-.375.798-.375.199 0 .399.002.573.01.184.009.431-.07.674.514.249.599.848 2.073.923 2.223.075.15.125.325.025.525-.1.2-.15.325-.299.5-.15.175-.315.391-.449.525-.15.15-.306.312-.131.612.175.3.776 1.28 1.666 2.073 1.145 1.021 2.11 1.337 2.41 1.487.299.15.474.125.649-.075.175-.2.748-.874.948-1.174.199-.3.399-.25.673-.15.275.1 1.746.824 2.046.974.299.15.499.225.573.35.075.124.075.724-.171 1.417z"/>
     </symbol>
@@ -113,14 +113,14 @@
 
 
   <!-- =========================================================================
-       SECCIÓN 1: BARRA DE NAVEGACIÓN MINIMALISTA FIJA
+       1. CABECERA SUPERIOR MINIMALISTA
   ========================================================================== -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#E8E8E6]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between">
       
-      <!-- Logotipo OSSORA en cabecera -->
+      <!-- Logo OSSORA -->
       <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
-        <svg class="w-10 h-10 transition-transform duration-300 group-hover:scale-105" aria-label="OSSORA Monograma">
+        <svg viewBox="0 0 240 240" class="w-10 h-10 transition-transform duration-300 group-hover:scale-105" aria-label="OSSORA Monograma">
           <use href="#ossora-monogram"></use>
         </svg>
         <div class="flex flex-col">
@@ -129,21 +129,21 @@
         </div>
       </a>
 
-      <!-- Enlaces de navegación suaves -->
+      <!-- Navegación -->
       <nav class="hidden md:flex items-center gap-9 text-[11px] uppercase tracking-[0.2em] text-[#666666] font-medium">
         <a href="#marca" class="hover:text-[#0B0B0B] transition-colors">La Marca</a>
         <a href="#coleccion" class="hover:text-[#0B0B0B] transition-colors">Colección</a>
         <a href="#guia-tallas" class="hover:text-[#0B0B0B] transition-colors">Guía de Tallas</a>
       </nav>
 
-      <!-- Botón directo a WhatsApp + Resumen de consulta múltiple -->
+      <!-- Botón WhatsApp + Consulta múltiple -->
       <div class="flex items-center gap-2.5 sm:gap-3">
         <button type="button" onclick="consultarWhatsappGeneral()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 border border-[#E8E8E6] hover:border-[#0B0B0B] text-[11px] uppercase tracking-[0.16em] font-medium text-[#0B0B0B] transition-colors">
-          <svg class="w-3.5 h-3.5"><use href="#icono-whatsapp"></use></svg>
+          <svg viewBox="0 0 24 24" class="w-3.5 h-3.5"><use href="#icono-whatsapp"></use></svg>
           <span>WhatsApp</span>
         </button>
 
-        <button type="button" onclick="alternarPanelConsulta()" class="flex items-center gap-2.5 bg-[#F6F6F5] hover:bg-[#EFEFED] border border-[#E8E8E6] px-4 py-2.5 transition-colors focus:outline-none" aria-label="Abrir resumen de consulta">
+        <button type="button" onclick="alternarPanelConsulta()" class="flex items-center gap-2.5 bg-[#F6F6F5] hover:bg-[#EFEFED] border border-[#E8E8E6] px-4 py-2.5 transition-colors focus:outline-none" aria-label="Abrir consulta múltiple">
           <span class="text-[11px] uppercase tracking-[0.16em] font-medium text-[#0B0B0B]">Consulta</span>
           <span id="contador-consulta" class="font-tecnica bg-[#0B0B0B] text-white text-[10px] font-semibold px-1.5 py-0.5 min-w-[20px] text-center leading-none">0</span>
         </button>
@@ -156,7 +156,7 @@
       </div>
     </div>
 
-    <!-- Menú móvil desplegable -->
+    <!-- Menú móvil -->
     <div id="menu-movil" class="hidden md:hidden bg-white border-b border-[#E8E8E6] px-6 py-5 space-y-3.5 text-xs uppercase tracking-[0.2em] text-[#666666]">
       <a href="#marca" onclick="alternarMenuMovil()" class="block py-1.5 hover:text-[#0B0B0B]">La Marca</a>
       <a href="#coleccion" onclick="alternarMenuMovil()" class="block py-1.5 hover:text-[#0B0B0B]">Colección</a>
@@ -167,13 +167,12 @@
 
 
   <!-- =========================================================================
-       SECCIÓN 2: HERO EDITORIAL CENTRADO SOBRE BLANCO PURO
+       2. PORTADA PRINCIPAL (HERO EDITORIAL SOBRE BLANCO PURO)
   ========================================================================== -->
   <section class="bg-white border-b border-[#E8E8E6] py-20 sm:py-28 lg:py-32 px-4 sm:px-6">
     <div class="max-w-3xl mx-auto text-center flex flex-col items-center">
       
-      <!-- Monograma central nítido -->
-      <svg class="w-24 h-24 sm:w-28 sm:h-28 mb-6" aria-label="OSSORA Emblema Principal">
+      <svg viewBox="0 0 240 240" class="w-24 h-24 sm:w-28 sm:h-28 mb-6" aria-label="OSSORA Emblema Principal">
         <use href="#ossora-monogram"></use>
       </svg>
 
@@ -199,7 +198,7 @@
           Ver Colección
         </a>
         <button type="button" onclick="consultarWhatsappGeneral()" class="w-full sm:w-auto px-8 py-4 bg-white border border-[#E8E8E6] hover:border-[#0B0B0B] text-[#0B0B0B] font-titulo font-semibold text-[11px] uppercase tracking-[0.22em] transition-colors inline-flex items-center justify-center gap-2.5">
-          <svg class="w-3.5 h-3.5"><use href="#icono-whatsapp"></use></svg>
+          <svg viewBox="0 0 24 24" class="w-3.5 h-3.5"><use href="#icono-whatsapp"></use></svg>
           <span>Pedir por WhatsApp</span>
         </button>
       </div>
@@ -208,12 +207,11 @@
 
 
   <!-- =========================================================================
-       SECCIÓN 3: LA MARCA (IDENTIDAD + CONSTRUCCIÓN EN 3 BLOQUES NUMERADOS)
+       3. LA MARCA (IDENTIDAD Y CONSTRUCCIÓN)
   ========================================================================== -->
   <section id="marca" class="bg-[#F6F6F5] border-b border-[#E8E8E6] py-20 sm:py-28">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
       
-      <!-- Presentación de marca -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 pb-16 border-b border-[#E8E8E6]">
         <div class="lg:col-span-5">
           <span class="font-tecnica text-[11px] uppercase tracking-[0.2em] text-[#666666] block">01 // LA MARCA</span>
@@ -231,10 +229,7 @@
         </div>
       </div>
 
-      <!-- 3 Bloques Numerados -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-14">
-        
-        <!-- 01 / Origen -->
         <div class="bg-white border border-[#E8E8E6] p-8 flex flex-col justify-between space-y-6">
           <div>
             <span class="font-tecnica text-[11px] uppercase tracking-[0.18em] text-[#B58E43] font-semibold">01 / ORIGEN</span>
@@ -248,7 +243,6 @@
           </div>
         </div>
 
-        <!-- 02 / Estética -->
         <div class="bg-white border border-[#E8E8E6] p-8 flex flex-col justify-between space-y-6">
           <div>
             <span class="font-tecnica text-[11px] uppercase tracking-[0.18em] text-[#B58E43] font-semibold">02 / ESTÉTICA</span>
@@ -262,7 +256,6 @@
           </div>
         </div>
 
-        <!-- 03 / Construcción -->
         <div class="bg-white border border-[#E8E8E6] p-8 flex flex-col justify-between space-y-6">
           <div>
             <span class="font-tecnica text-[11px] uppercase tracking-[0.18em] text-[#B58E43] font-semibold">03 / CONSTRUCCIÓN</span>
@@ -275,21 +268,13 @@
             260 — 480 GSM · TIRADAS LIMITADAS
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
 
   <!-- =========================================================================
-       SECCIÓN 4: CATÁLOGO 'DROP 01' (7 CASILLAS EN REJILLA LIMPIA SIN FILTROS)
-       1. Camiseta 01 — Heavyweight Tee Negro (300 GSM)
-       2. Camiseta 02 — Heavyweight Tee Blanco Roto (300 GSM)
-       3. Camiseta 03 — Essential Boxy Tee Negro (280 GSM)
-       4. Camiseta 04 — Essential Boxy Tee Blanco Roto (280 GSM)
-       5. Sudadera 01 — Heavyweight Hoodie Negro (480 GSM)
-       6. Sudadera 02 — Heavyweight Hoodie Blanco Roto (480 GSM)
-       7. Conjunto No-Gi 01 — Rashguard + Short Técnico Negro (260 GSM)
+       4. CATÁLOGO 'DROP 01' (4 CAMISETAS + 2 SUDADERAS + 1 CONJUNTO NO-GI)
   ========================================================================== -->
   <section id="coleccion" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
     <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 pb-8 border-b border-[#E8E8E6]">
@@ -302,13 +287,13 @@
       </p>
     </div>
 
-    <!-- Rejilla limpia: 3 columnas en escritorio, 2 en tablet, 1 en móvil -->
+    <!-- Aquí se dibujan automáticamente las 7 prendas configuradas abajo -->
     <div id="grid-productos" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10"></div>
   </section>
 
 
   <!-- =========================================================================
-       SECCIÓN 5: GUÍA DE TALLAS EN CENTÍMETROS (CAMISETAS, SUDADERAS Y NO-GI)
+       5. GUÍA DE TALLAS EN CENTÍMETROS
   ========================================================================== -->
   <section id="guia-tallas" class="bg-[#F6F6F5] border-y border-[#E8E8E6] py-20 sm:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
@@ -323,8 +308,6 @@
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        
-        <!-- Tabla 1: Camisetas -->
         <div class="bg-white border border-[#E8E8E6] p-6 sm:p-7">
           <span class="font-tecnica text-[10px] uppercase tracking-[0.18em] text-[#B58E43] font-semibold">01 / CAMISETAS</span>
           <h3 class="font-titulo text-base font-bold text-[#0B0B0B] mt-1 mb-4">Heavyweight &amp; Boxy (280–300 GSM)</h3>
@@ -345,7 +328,6 @@
           </table>
         </div>
 
-        <!-- Tabla 2: Sudaderas -->
         <div class="bg-white border border-[#E8E8E6] p-6 sm:p-7">
           <span class="font-tecnica text-[10px] uppercase tracking-[0.18em] text-[#B58E43] font-semibold">02 / SUDADERAS</span>
           <h3 class="font-titulo text-base font-bold text-[#0B0B0B] mt-1 mb-4">Heavyweight Hoodie (480 GSM)</h3>
@@ -366,7 +348,6 @@
           </table>
         </div>
 
-        <!-- Tabla 3: Conjunto No-Gi -->
         <div class="bg-white border border-[#E8E8E6] p-6 sm:p-7">
           <span class="font-tecnica text-[10px] uppercase tracking-[0.18em] text-[#B58E43] font-semibold">03 / CONJUNTO NO-GI</span>
           <h3 class="font-titulo text-base font-bold text-[#0B0B0B] mt-1 mb-4">Rashguard + Short Técnico (260 GSM)</h3>
@@ -386,22 +367,19 @@
             </tbody>
           </table>
         </div>
-
       </div>
     </div>
   </section>
 
 
   <!-- =========================================================================
-       SECCIÓN 6: PIE DE PÁGINA MINIMALISTA Y MODALES LEGALES (ESPAÑA)
+       6. PIE DE PÁGINA Y ENLACES LEGALES (ESPAÑA)
   ========================================================================== -->
   <footer class="bg-white pt-16 pb-12 text-xs text-[#666666]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-[#E8E8E6]">
-        
-        <!-- Logo Footer -->
         <div class="flex items-center gap-3.5">
-          <svg class="w-9 h-9" aria-label="OSSORA Monograma Footer">
+          <svg viewBox="0 0 240 240" class="w-9 h-9" aria-label="OSSORA Monograma Footer">
             <use href="#ossora-monogram"></use>
           </svg>
           <div>
@@ -410,10 +388,9 @@
           </div>
         </div>
 
-        <!-- Enlaces de contacto y textos legales obligatorios en España -->
         <div class="flex flex-wrap items-center gap-6 sm:gap-8 font-medium">
           <button type="button" onclick="consultarWhatsappGeneral()" class="text-[#0B0B0B] hover:opacity-75 transition-opacity inline-flex items-center gap-1.5">
-            <svg class="w-3.5 h-3.5"><use href="#icono-whatsapp"></use></svg>
+            <svg viewBox="0 0 24 24" class="w-3.5 h-3.5"><use href="#icono-whatsapp"></use></svg>
             <span>WhatsApp</span>
           </button>
           <a id="enlace-instagram" href="#" target="_blank" rel="noopener noreferrer" class="hover:text-[#0B0B0B] transition-colors">Instagram</a>
@@ -431,27 +408,22 @@
   </footer>
 
 
-  <!-- =========================================================================
-       BOTÓN FLOTANTE DE WHATSAPP EN ESQUINA INFERIOR DERECHA
-  ========================================================================== -->
+  <!-- Botón flotante WhatsApp -->
   <button type="button" onclick="consultarWhatsappGeneral()" class="fixed bottom-6 right-6 z-40 bg-[#0B0B0B] hover:bg-[#222222] text-white px-5 py-3.5 shadow-lg border border-white/10 flex items-center gap-2.5 transition-all duration-300 group" aria-label="Contactar por WhatsApp">
-    <svg class="w-4 h-4 text-white transition-transform group-hover:scale-110"><use href="#icono-whatsapp"></use></svg>
+    <svg viewBox="0 0 24 24" class="w-4 h-4 text-white transition-transform group-hover:scale-110"><use href="#icono-whatsapp"></use></svg>
     <span class="font-titulo text-[11px] font-semibold uppercase tracking-[0.18em] hidden sm:inline">WhatsApp</span>
   </button>
 
 
-  <!-- =========================================================================
-       CAJÓN LATERAL PARA CONSULTA MÚLTIPLE POR WHATSAPP
-  ========================================================================== -->
-  <div id="fondo-consulta" onclick="alternarPanelConsulta()" class="fixed inset-0 bg-black/40 backdrop-blur-xs z-50 hidden"></div>
-
+  <!-- Panel lateral de Consulta Múltiple -->
+  <div id="fondo-consulta" onclick="alternarPanelConsulta()" class="fixed inset-0 bg-black/40 backdrop-blur-sm z-50 hidden"></div>
   <aside id="panel-consulta" class="fixed top-0 right-0 h-full w-full max-w-md bg-white border-l border-[#E8E8E6] z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col shadow-2xl">
     <div class="p-6 border-b border-[#E8E8E6] flex items-center justify-between">
       <div>
         <h3 class="font-titulo text-sm font-bold tracking-[0.18em] uppercase text-[#0B0B0B]">Consulta Múltiple</h3>
         <p class="text-[11px] text-[#666666] mt-0.5 font-light">Agrupa varias prendas en un solo mensaje</p>
       </div>
-      <button type="button" onclick="alternarPanelConsulta()" class="p-2 text-[#666666] hover:text-[#0B0B0B] focus:outline-none" aria-label="Cerrar panel de consulta">
+      <button type="button" onclick="alternarPanelConsulta()" class="p-2 text-[#666666] hover:text-[#0B0B0B] focus:outline-none" aria-label="Cerrar">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"></path></svg>
       </button>
     </div>
@@ -467,16 +439,14 @@
         No se realiza ningún cobro en la web. Te atenderemos por WhatsApp para confirmar tallas y envío.
       </p>
       <button id="boton-enviar-consulta" type="button" onclick="enviarConsultaPorWhatsapp()" class="w-full py-4 bg-[#0B0B0B] text-white font-titulo font-semibold text-[11px] uppercase tracking-[0.2em] hover:bg-[#222222] transition-colors disabled:opacity-40 disabled:cursor-not-allowed flex items-center justify-center gap-2.5">
-        <svg class="w-4 h-4"><use href="#icono-whatsapp"></use></svg>
+        <svg viewBox="0 0 24 24" class="w-4 h-4"><use href="#icono-whatsapp"></use></svg>
         <span>Enviar Consulta por WhatsApp</span>
       </button>
     </div>
   </aside>
 
 
-  <!-- =========================================================================
-       VISOR LIGHTBOX A PANTALLA COMPLETA AL HACER CLIC EN UNA FOTO
-  ========================================================================== -->
+  <!-- Visor Lightbox a pantalla completa -->
   <div id="modal-lightbox" class="fixed inset-0 z-50 hidden bg-white/98 backdrop-blur-md flex-col justify-between p-4 sm:p-8">
     <div class="max-w-6xl w-full mx-auto flex items-center justify-between border-b border-[#E8E8E6] pb-4">
       <div>
@@ -492,9 +462,7 @@
       <button type="button" onclick="navegarLightbox(-1)" class="absolute left-0 sm:left-4 z-10 w-11 h-11 bg-white border border-[#E8E8E6] hover:border-[#0B0B0B] flex items-center justify-center text-[#0B0B0B] transition-colors" aria-label="Foto anterior">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 19l-7-7 7-7"></path></svg>
       </button>
-
       <div id="lightbox-contenido" class="h-full max-h-[70vh] aspect-[4/5] bg-[#F6F6F5] border border-[#E8E8E6] flex items-center justify-center overflow-hidden"></div>
-
       <button type="button" onclick="navegarLightbox(1)" class="absolute right-0 sm:right-4 z-10 w-11 h-11 bg-white border border-[#E8E8E6] hover:border-[#0B0B0B] flex items-center justify-center text-[#0B0B0B] transition-colors" aria-label="Foto siguiente">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M9 5l7 7-7 7"></path></svg>
       </button>
@@ -504,14 +472,12 @@
   </div>
 
 
-  <!-- =========================================================================
-       MODAL TEXTOS LEGALES (AVISO LEGAL, PRIVACIDAD Y DEVOLUCIONES)
-  ========================================================================== -->
-  <div id="modal-legal" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-xs items-center justify-center p-4">
+  <!-- Modal Textos Legales -->
+  <div id="modal-legal" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-sm items-center justify-center p-4">
     <div class="bg-white border border-[#E8E8E6] max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
       <div class="p-6 border-b border-[#E8E8E6] flex items-center justify-between">
         <h3 id="legal-titulo" class="font-titulo text-sm sm:text-base font-bold uppercase tracking-[0.16em] text-[#0B0B0B]">Aviso Legal</h3>
-        <button type="button" onclick="cerrarModalLegal()" class="p-2 text-[#666666] hover:text-[#0B0B0B] focus:outline-none" aria-label="Cerrar ventana legal">
+        <button type="button" onclick="cerrarModalLegal()" class="p-2 text-[#666666] hover:text-[#0B0B0B] focus:outline-none" aria-label="Cerrar">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"></path></svg>
         </button>
       </div>
@@ -526,519 +492,380 @@
 
 
   <!-- =========================================================================
-       JAVASCRIPT DE LA TIENDA OSSORA
-       TODO ESTÁ DIVIDIDO EN 3 BLOQUES CLAROS PARA QUE PUEDAS EDITARLO FÁCIL:
-       [1] CONFIGURACION_OSSORA  -> Tu teléfono de WhatsApp e Instagram
-       [2] CATALOGO_PRENDAS      -> Las 7 prendas (4 camisetas, 2 sudaderas, 1 No-Gi)
-       [3] TEXTOS_LEGALES        -> Tus datos fiscales para España
-  ========================================================================== -->
+       =========================================================================
+       ZONA EDITABLE POR TI (SOLO TIENES QUE TOCAR ESTOS 3 BLOQUES)
+       =========================================================================
+       ========================================================================= -->
   <script>
-    /* =========================================================================
-       [1] CONFIGURACIÓN GENERAL (EDITA AQUÍ TU WHATSAPP E INSTAGRAM)
-    ========================================================================= */
-    const CONFIGURACION_OSSORA = {
-      // Pon tu número de WhatsApp en formato internacional SIN '+' ni espacios (Ej: "34612345678")
-      telefonoWhatsapp: "34600000000",
-
-      // Subtítulo que aparece debajo de OSSORA en cabecera, hero y footer
+    /* -------------------------------------------------------------------------
+       BLOQUE A: TU WHATSAPP, INSTAGRAM Y SUBTÍTULO
+       - Pon tu teléfono con el 34 delante y SIN espacios ni símbolo +
+         Ejemplo: "34612345678"
+    ------------------------------------------------------------------------- */
+    const CONFIGURACION = {
+      telefonoWhatsapp: "34692720685",
       subtituloMarca: "BRAZILIAN JIU-JITSU",
-
-      // Enlace a tu perfil de Instagram
       instagramUrl: "https://instagram.com/",
-
-      // Mensaje automático cuando pulsan el botón general de WhatsApp
-      mensajeGeneralWhatsapp: "Hola OSSORA, me gustaría hacer una consulta sobre disponibilidad y tallas del Drop 01."
+      mensajeGeneral: "Hola OSSORA, me gustaría consultar disponibilidad y tallas del Drop 01."
     };
 
 
-    /* =========================================================================
-       [2] CATÁLOGO DE PRENDAS (7 CASILLAS: 4 CAMISETAS, 2 SUDADERAS, 1 NO-GI)
-       CÓMO PONER TUS PROPIAS FOTOS (4 O 5 POR PRENDA EN PROPORCIÓN 4:5):
-       1. Crea una carpeta llamada "fotos" junto a este archivo index.html.
-       2. Guarda tus imágenes verticales (ej: 1080x1350 px) dentro de "fotos".
-       3. Escribe sus rutas en el array 'fotos' de cada prenda:
+    /* -------------------------------------------------------------------------
+       BLOQUE B: TUS 7 PRENDAS (4 CAMISETAS + 2 SUDADERAS + 1 CONJUNTO NO-GI)
+       CÓMO PONER TUS FOTOS (4 O 5 FOTOS VERTICALES 4:5 POR PRENDA):
+       1. Crea una carpeta llamada "fotos" al lado de este archivo index.html.
+       2. Mete tus imágenes dentro de "fotos" (ejemplo: camiseta1-1.jpg).
+       3. Escribe la ruta dentro de las comillas de 'fotos':
           fotos: [
-            "fotos/camiseta1-frente.jpg",
-            "fotos/camiseta1-espalda.jpg",
-            "fotos/camiseta1-detalle.jpg",
-            "fotos/camiseta1-modelo1.jpg",
-            "fotos/camiseta1-modelo2.jpg"
+            "fotos/camiseta1-1.jpg",
+            "fotos/camiseta1-2.jpg",
+            "fotos/camiseta1-3.jpg",
+            "fotos/camiseta1-4.jpg",
+            "fotos/camiseta1-5.jpg"
           ]
-       * Mientras el array 'fotos' esté vacío [] (o si una ruta aún no existe),
-         se mostrarán automáticamente las 5 vistas técnicas de estudio en 4:5.
-    ========================================================================= */
-    const CATALOGO_PRENDAS = [
-      // -----------------------------------------------------------------------
-      // CASILLA 01 — CAMISETA 1
-      // -----------------------------------------------------------------------
+       * Mientras estén vacías "", se verán los bocetos limpios de estudio.
+    ------------------------------------------------------------------------- */
+    const PRENDAS = [
+      // 1. CAMISETA 01
       {
         id: "camiseta-01",
-        codigo: "01 / CAMISETA",
+        etiqueta: "01 / CAMISETA",
         nombre: "Heavyweight Tee — Negro",
-        subtitulo: "100 % Algodón Orgánico Compacto · 300 GSM",
+        tejido: "100 % Algodón Orgánico Compacto · 300 GSM",
         precio: 38.00,
-        tipoSilueta: "camiseta",
-        colorPrenda: "#141414",
-        colorTrazo: "#2E2E2E",
+        silueta: "camiseta",
+        colorFondo: "#141414",
+        colorLinea: "#2E2E2E",
         colorLogo: "#FFFFFF",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Corte relajado de hombro caído con cuello canalé ancho de 2,8 cm y monograma OSSORA estampado en alta densidad.",
         fotos: [
-          // "fotos/camiseta-01-vista-1.jpg",
-          // "fotos/camiseta-01-vista-2.jpg",
-          // "fotos/camiseta-01-vista-3.jpg",
-          // "fotos/camiseta-01-vista-4.jpg",
-          // "fotos/camiseta-01-vista-5.jpg"
+          "", // Foto 1 (Frontal)
+          "", // Foto 2 (Espalda)
+          "", // Foto 3 (Detalle tejido)
+          "", // Foto 4 (Detalle logo)
+          ""  // Foto 5 (Etiqueta / Puesta)
         ]
       },
 
-      // -----------------------------------------------------------------------
-      // CASILLA 02 — CAMISETA 2
-      // -----------------------------------------------------------------------
+      // 2. CAMISETA 02
       {
         id: "camiseta-02",
-        codigo: "02 / CAMISETA",
+        etiqueta: "02 / CAMISETA",
         nombre: "Heavyweight Tee — Blanco Roto",
-        subtitulo: "100 % Algodón Orgánico Compacto · 300 GSM",
+        tejido: "100 % Algodón Orgánico Compacto · 300 GSM",
         precio: 38.00,
-        tipoSilueta: "camiseta",
-        colorPrenda: "#F3F2EE",
-        colorTrazo: "#D4D2CA",
+        silueta: "camiseta",
+        colorFondo: "#F3F2EE",
+        colorLinea: "#D4D2CA",
         colorLogo: "#0B0B0B",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Tejido opaco de alto gramaje sin transparencia, pre-encogido en lavadero y acabado suave al tacto.",
         fotos: [
-          // "fotos/camiseta-02-vista-1.jpg",
-          // "fotos/camiseta-02-vista-2.jpg",
-          // "fotos/camiseta-02-vista-3.jpg",
-          // "fotos/camiseta-02-vista-4.jpg",
-          // "fotos/camiseta-02-vista-5.jpg"
+          "", // Foto 1
+          "", // Foto 2
+          "", // Foto 3
+          "", // Foto 4
+          ""  // Foto 5
         ]
       },
 
-      // -----------------------------------------------------------------------
-      // CASILLA 03 — CAMISETA 3
-      // -----------------------------------------------------------------------
+      // 3. CAMISETA 03
       {
         id: "camiseta-03",
-        codigo: "03 / CAMISETA",
+        etiqueta: "03 / CAMISETA",
         nombre: "Essential Boxy Tee — Negro",
-        subtitulo: "Algodón Peinado Pesado · 280 GSM",
+        tejido: "Algodón Peinado Pesado · 280 GSM",
         precio: 36.00,
-        tipoSilueta: "camiseta",
-        colorPrenda: "#1C1C1C",
-        colorTrazo: "#383838",
+        silueta: "camiseta",
+        colorFondo: "#1C1C1C",
+        colorLinea: "#383838",
         colorLogo: "#FFFFFF",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Patronaje boxy ligeramente más corto de largo con caída estructurada y sello hanko en contraste.",
         fotos: [
-          // "fotos/camiseta-03-vista-1.jpg",
-          // "fotos/camiseta-03-vista-2.jpg",
-          // "fotos/camiseta-03-vista-3.jpg",
-          // "fotos/camiseta-03-vista-4.jpg",
-          // "fotos/camiseta-03-vista-5.jpg"
+          "", // Foto 1
+          "", // Foto 2
+          "", // Foto 3
+          "", // Foto 4
+          ""  // Foto 5
         ]
       },
 
-      // -----------------------------------------------------------------------
-      // CASILLA 04 — CAMISETA 4
-      // -----------------------------------------------------------------------
+      // 4. CAMISETA 04
       {
         id: "camiseta-04",
-        codigo: "04 / CAMISETA",
+        etiqueta: "04 / CAMISETA",
         nombre: "Essential Boxy Tee — Blanco Roto",
-        subtitulo: "Algodón Peinado Pesado · 280 GSM",
+        tejido: "Algodón Peinado Pesado · 280 GSM",
         precio: 36.00,
-        tipoSilueta: "camiseta",
-        colorPrenda: "#FAF9F6",
-        colorTrazo: "#DCDAD3",
+        silueta: "camiseta",
+        colorFondo: "#FAF9F6",
+        colorLinea: "#DCDAD3",
         colorLogo: "#0B0B0B",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Versión en blanco natural con doble pespunte en mangas y bajo para conservar la estructura lavado tras lavado.",
         fotos: [
-          // "fotos/camiseta-04-vista-1.jpg",
-          // "fotos/camiseta-04-vista-2.jpg",
-          // "fotos/camiseta-04-vista-3.jpg",
-          // "fotos/camiseta-04-vista-4.jpg",
-          // "fotos/camiseta-04-vista-5.jpg"
+          "", // Foto 1
+          "", // Foto 2
+          "", // Foto 3
+          "", // Foto 4
+          ""  // Foto 5
         ]
       },
 
-      // -----------------------------------------------------------------------
-      // CASILLA 05 — SUDADERA 1
-      // -----------------------------------------------------------------------
+      // 5. SUDADERA 01
       {
         id: "sudadera-01",
-        codigo: "05 / SUDADERA",
+        etiqueta: "05 / SUDADERA",
         nombre: "Heavyweight Hoodie — Negro",
-        subtitulo: "100 % Algodón French Terry · 480 GSM",
+        tejido: "100 % Algodón French Terry · 480 GSM",
         precio: 74.00,
-        tipoSilueta: "sudadera",
-        colorPrenda: "#121212",
-        colorTrazo: "#2C2C2C",
+        silueta: "sudadera",
+        colorFondo: "#121212",
+        colorLinea: "#2C2C2C",
         colorLogo: "#FFFFFF",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Capucha de doble capa sin cordones para un perfil limpio, bolsillo canguro reforzado y monograma bordado en relieve.",
         fotos: [
-          // "fotos/sudadera-01-vista-1.jpg",
-          // "fotos/sudadera-01-vista-2.jpg",
-          // "fotos/sudadera-01-vista-3.jpg",
-          // "fotos/sudadera-01-vista-4.jpg",
-          // "fotos/sudadera-01-vista-5.jpg"
+          "", // Foto 1
+          "", // Foto 2
+          "", // Foto 3
+          "", // Foto 4
+          ""  // Foto 5
         ]
       },
 
-      // -----------------------------------------------------------------------
-      // CASILLA 06 — SUDADERA 2
-      // -----------------------------------------------------------------------
+      // 6. SUDADERA 02
       {
         id: "sudadera-02",
-        codigo: "06 / SUDADERA",
+        etiqueta: "06 / SUDADERA",
         nombre: "Heavyweight Hoodie — Blanco Roto",
-        subtitulo: "100 % Algodón French Terry · 480 GSM",
+        tejido: "100 % Algodón French Terry · 480 GSM",
         precio: 74.00,
-        tipoSilueta: "sudadera",
-        colorPrenda: "#F2F1ED",
-        colorTrazo: "#D2D0C8",
+        silueta: "sudadera",
+        colorFondo: "#F2F1ED",
+        colorLinea: "#D2D0C8",
         colorLogo: "#0B0B0B",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Felpa americana de 480 gramos con interior sin perchar, puños elásticos de alta recuperación y caída estructurada.",
         fotos: [
-          // "fotos/sudadera-02-vista-1.jpg",
-          // "fotos/sudadera-02-vista-2.jpg",
-          // "fotos/sudadera-02-vista-3.jpg",
-          // "fotos/sudadera-02-vista-4.jpg",
-          // "fotos/sudadera-02-vista-5.jpg"
+          "", // Foto 1
+          "", // Foto 2
+          "", // Foto 3
+          "", // Foto 4
+          ""  // Foto 5
         ]
       },
 
-      // -----------------------------------------------------------------------
-      // CASILLA 07 — CONJUNTO DE NO-GI
-      // -----------------------------------------------------------------------
+      // 7. CONJUNTO NO-GI
       {
         id: "conjunto-nogi-01",
-        codigo: "07 / CONJUNTO NO-GI",
+        etiqueta: "07 / CONJUNTO NO-GI",
         nombre: "Pack Técnico No-Gi — Rashguard + Short",
-        subtitulo: "Poliéster Reciclado / Elastano · 260 GSM",
+        tejido: "Poliéster Reciclado / Elastano · 260 GSM",
         precio: 88.00,
-        tipoSilueta: "nogi",
-        colorPrenda: "#151515",
-        colorTrazo: "#303030",
+        silueta: "nogi",
+        colorFondo: "#151515",
+        colorLinea: "#303030",
         colorLogo: "#FFFFFF",
         tallas: ["S", "M", "L", "XL"],
         descripcion: "Conjunto completo para grappling: rashguard de compresión con banda interior de silicona antideslizante y short técnico sin bolsillos ni piezas metálicas.",
         fotos: [
-          // "fotos/nogi-01-vista-1.jpg",
-          // "fotos/nogi-01-vista-2.jpg",
-          // "fotos/nogi-01-vista-3.jpg",
-          // "fotos/nogi-01-vista-4.jpg",
-          // "fotos/nogi-01-vista-5.jpg"
+          "", // Foto 1
+          "", // Foto 2
+          "", // Foto 3
+          "", // Foto 4
+          ""  // Foto 5
         ]
       }
     ];
 
 
-    /* =========================================================================
-       [3] TEXTOS LEGALES PARA ESPAÑA (RELLENA TUS DATOS ANTES DE PUBLICAR)
-    ========================================================================= */
-    const TEXTOS_LEGALES = {
-      aviso: {
-        titulo: "Aviso Legal (LSSI-CE)",
-        contenido: `
-          <p><strong class="text-[#0B0B0B]">Titular de la web:</strong> [TU NOMBRE Y APELLIDOS O RAZÓN SOCIAL]</p>
-          <p><strong class="text-[#0B0B0B]">NIF / CIF:</strong> [TU NIF O CIF]</p>
-          <p><strong class="text-[#0B0B0B]">Domicilio fiscal:</strong> [TU DIRECCIÓN COMPLETA, CÓDIGO POSTAL Y CIUDAD, ESPAÑA]</p>
-          <p><strong class="text-[#0B0B0B]">Correo electrónico de contacto:</strong> [TU EMAIL DE ATENCIÓN AL CLIENTE]</p>
-          <p>Este sitio web tiene carácter informativo y de catálogo comercial para la marca <strong>OSSORA</strong>. Todas las solicitudes de pedido se gestionan de forma personalizada a través de atención directa vía WhatsApp.</p>
-        `
-      },
-      privacidad: {
-        titulo: "Política de Privacidad (RGPD)",
-        contenido: `
-          <p><strong class="text-[#0B0B0B]">Responsable del tratamiento:</strong> [TU NOMBRE O EMPRESA], con NIF [TU NIF].</p>
-          <p><strong class="text-[#0B0B0B]">Finalidad:</strong> Atender tus consultas sobre prendas, disponibilidad de tallas y gestionar el envío y facturación de los pedidos solicitados voluntariamente a través de WhatsApp.</p>
-          <p><strong class="text-[#0B0B0B]">Legitimación:</strong> Consentimiento expreso del interesado al iniciar la conversación y ejecución de la relación contractual de compraventa.</p>
-          <p><strong class="text-[#0B0B0B]">Derechos:</strong> Puedes ejercer tus derechos de acceso, rectificación, supresión y oposición escribiendo a [TU EMAIL DE CONTACTO]. Esta web no utiliza cookies publicitarias ni rastreadores de terceros.</p>
-        `
-      },
-      condiciones: {
-        titulo: "Condiciones de Pedido, Envíos y Devoluciones",
-        contenido: `
-          <p><strong class="text-[#0B0B0B]">1. Proceso de pedido:</strong> Selecciona la prenda y talla en el catálogo y pulsa en <em>Pedir por WhatsApp</em>. Confirmaremos disponibilidad en stock, importe total con envío y método de pago antes de preparar el paquete.</p>
-          <p><strong class="text-[#0B0B0B]">2. Precios e impuestos:</strong> Todos los precios mostrados incluyen el 21 % de IVA aplicable en España.</p>
-          <p><strong class="text-[#0B0B0B]">3. Envíos:</strong> Entregas en Península en 24–48 horas laborables mediante mensajería o punto de recogida.</p>
-          <p><strong class="text-[#0B0B0B]">4. Derecho de desistimiento (14 días naturales):</strong> Conforme a la Ley General para la Defensa de los Consumidores y Usuarios en España, dispones de <strong>14 días naturales</strong> desde la recepción del pedido para solicitar un cambio de talla o devolución, siempre que la prenda no haya sido usada ni lavada y conserve su etiquetado original.</p>
-        `
-      }
+    /* -------------------------------------------------------------------------
+       BLOQUE C: TUS DATOS LEGALES PARA ESPAÑA
+       Solo rellena los 4 campos de texto entre comillas antes de publicar.
+    ------------------------------------------------------------------------- */
+    const DATOS_LEGALES = {
+      titular: "Tu Nombre y Apellidos (o Razón Social)",
+      nif: "Tu NIF o CIF",
+      direccion: "Tu Dirección Fiscal, Código Postal y Ciudad (España)",
+      email: "tuemail@ossora.es"
     };
 
 
     /* =========================================================================
-       LÓGICA INTERNA DE LA TIENDA (NO NECESITAS TOCAR NADA AQUÍ DEBAJO)
+       MOTOR INTERNO DE LA WEB (NO NECESITAS MODIFICAR NADA DE AQUÍ PARA ABAJO)
     ========================================================================= */
-    const estadoGaleria = {};   // Índice de foto activa por cada prenda
-    const tallaActiva = {};     // Talla seleccionada por cada prenda
-    let listaConsulta = [];     // Lista de prendas acumuladas en el cajón de consulta
-    let lightboxActual = { productoId: null, indice: 0 };
+    const fotoActualPorPrenda = {};
+    const tallaPorPrenda = {};
+    let bolsaConsulta = [];
+    let estadoLightbox = { id: null, indice: 0 };
 
-    // Inicialización al cargar la página
     document.addEventListener("DOMContentLoaded", () => {
       document.getElementById("anio-actual").textContent = new Date().getFullYear();
-      document.getElementById("cabecera-subtitulo").textContent = CONFIGURACION_OSSORA.subtituloMarca;
-      document.getElementById("hero-subtitulo").textContent = CONFIGURACION_OSSORA.subtituloMarca;
-      document.getElementById("footer-subtitulo").textContent = CONFIGURACION_OSSORA.subtituloMarca;
-      document.getElementById("enlace-instagram").href = CONFIGURACION_OSSORA.instagramUrl;
+      document.getElementById("cabecera-subtitulo").textContent = CONFIGURACION.subtituloMarca;
+      document.getElementById("hero-subtitulo").textContent = CONFIGURACION.subtituloMarca;
+      document.getElementById("footer-subtitulo").textContent = CONFIGURACION.subtituloMarca;
+      document.getElementById("enlace-instagram").href = CONFIGURACION.instagramUrl;
 
-      CATALOGO_PRENDAS.forEach((p) => {
-        estadoGaleria[p.id] = 0;
-        tallaActiva[p.id] = p.tallas.includes("M") ? "M" : p.tallas[0];
+      PRENDAS.forEach((p) => {
+        fotoActualPorPrenda[p.id] = 0;
+        tallaPorPrenda[p.id] = p.tallas.includes("M") ? "M" : p.tallas[0];
       });
 
-      renderizarCatalogo();
-      actualizarPanelConsulta();
+      pintarCatalogo();
+      pintarConsulta();
     });
 
-    // Genera el SVG vectorial de respaldo en 4:5 (5 vistas distintas por prenda)
-    function crearVistaEstudioSVG(producto, indiceVista) {
-      const etiquetasVista = [
+    // Dibuja un boceto vectorial de estudio limpio en proporción 4:5 si no hay foto real
+    function generarBocetoEstudio(prenda, vistaIdx) {
+      const nombresVista = [
         "01 · VISTA FRONTAL",
         "02 · VISTA POSTERIOR",
         "03 · DETALLE TEJIDO",
         "04 · MONOGRAMA",
         "05 · ETIQUETA INTERIOR"
       ];
-      const etiqueta = etiquetasVista[indiceVista] || `0${indiceVista + 1} · ESTUDIO`;
-      const fill = producto.colorPrenda;
-      const stroke = producto.colorTrazo;
-      const logoColor = producto.colorLogo;
+      const pie = nombresVista[vistaIdx] || ("0" + (vistaIdx + 1) + " · ESTUDIO");
+      const bg = prenda.colorFondo;
+      const ln = prenda.colorLinea;
+      const lg = prenda.colorLogo;
+      let cuerpo = "";
 
-      let dibujo = "";
-
-      if (indiceVista === 2) {
-        // Vista 3: Detalle macro de trama textil y gramaje
-        dibujo = `
-          <defs>
-            <pattern id="trama-${producto.id}" width="12" height="12" patternUnits="userSpaceOnUse">
-              <path d="M 12 0 L 0 0 0 12" fill="none" stroke="${stroke}" stroke-width="0.9" opacity="0.55"/>
-              <circle cx="6" cy="6" r="1.1" fill="${stroke}" opacity="0.45"/>
-            </pattern>
-          </defs>
-          <rect x="65" y="95" width="270" height="310" fill="${fill}" stroke="${stroke}" stroke-width="1.5"/>
-          <rect x="65" y="95" width="270" height="310" fill="url(#trama-${producto.id})"/>
-          <line x1="65" y1="250" x2="335" y2="250" stroke="${stroke}" stroke-width="1.5" stroke-dasharray="5 4"/>
-          <text x="200" y="236" fill="${logoColor}" font-size="11" font-family="JetBrains Mono, monospace" text-anchor="middle" letter-spacing="2.5">${producto.subtitulo.split("·")[1]?.trim() || "ALTO GRAMAJE"}</text>
-          <text x="200" y="272" fill="${logoColor}" opacity="0.7" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="middle" letter-spacing="2">DOBLE PESPUNTE REFORZADO</text>
+      if (vistaIdx === 2) {
+        cuerpo = `
+          <rect x="65" y="95" width="270" height="310" fill="${bg}" stroke="${ln}" stroke-width="1.5"/>
+          <line x1="65" y1="250" x2="335" y2="250" stroke="${ln}" stroke-width="1.5" stroke-dasharray="6 4"/>
+          <text x="200" y="236" fill="${lg}" font-size="11" font-family="JetBrains Mono, monospace" text-anchor="middle" letter-spacing="2">${prenda.tejido.split("·")[1] ? prenda.tejido.split("·")[1].trim() : "ALTO GRAMAJE"}</text>
+          <text x="200" y="272" fill="${lg}" opacity="0.7" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="middle" letter-spacing="2">COSTURA REFORZADA</text>
         `;
-      } else if (indiceVista === 3) {
-        // Vista 4: Primer plano del monograma OSSORA sobre la tela
-        dibujo = `
-          <rect x="55" y="80" width="290" height="340" fill="${fill}" stroke="${stroke}" stroke-width="1.5"/>
-          <g transform="translate(132, 165) scale(0.56)">
-            <circle cx="120" cy="120" r="68" fill="none" stroke="#B58E43" stroke-width="7" stroke-dasharray="58 48.8" stroke-dashoffset="29" stroke-linecap="round"/>
-            <path d="M 172 78 H 84 C 63 78 52 90 52 105 C 52 120 64 128 86 133 L 154 148 C 176 153 188 161 188 176 C 188 191 177 203 156 203 H 68" fill="none" stroke="${logoColor}" stroke-width="18" stroke-linejoin="round"/>
-            <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178" fill="none" stroke="${fill}" stroke-width="30" stroke-linecap="round"/>
-            <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178" fill="none" stroke="${logoColor}" stroke-width="18" stroke-linecap="round"/>
-            <path d="M 84 78 H 138" fill="none" stroke="${logoColor}" stroke-width="18"/>
-            <rect x="178" y="180" width="34" height="34" rx="3" fill="${fill}" stroke="#B8292F" stroke-width="3"/>
-            <text x="195" y="204" fill="#B8292F" font-size="21" font-weight="700" text-anchor="middle">空</text>
-          </g>
-          <text x="200" y="340" fill="${logoColor}" font-size="14" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" letter-spacing="5">OSSORA</text>
+      } else if (vistaIdx === 3) {
+        cuerpo = `
+          <rect x="55" y="80" width="290" height="340" fill="${bg}" stroke="${ln}" stroke-width="1.5"/>
+          <circle cx="200" cy="235" r="44" fill="none" stroke="#B58E43" stroke-width="3" stroke-dasharray="36 30" stroke-dashoffset="18"/>
+          <text x="200" y="244" fill="${lg}" font-size="26" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" letter-spacing="2">SS</text>
+          <rect x="236" y="264" width="22" height="22" rx="2" fill="${bg}" stroke="#B8292F" stroke-width="1.8"/>
+          <text x="247" y="279" fill="#B8292F" font-size="13" font-weight="700" text-anchor="middle">空</text>
+          <text x="200" y="334" fill="${lg}" font-size="14" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" letter-spacing="5">OSSORA</text>
         `;
-      } else if (indiceVista === 4) {
-        // Vista 5: Etiqueta interior de cuello y especificaciones textiles
-        dibujo = `
-          <rect x="65" y="95" width="270" height="310" fill="${fill}" stroke="${stroke}" stroke-width="1.5"/>
+      } else if (vistaIdx === 4) {
+        cuerpo = `
+          <rect x="65" y="95" width="270" height="310" fill="${bg}" stroke="${ln}" stroke-width="1.5"/>
           <rect x="125" y="155" width="150" height="190" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.5"/>
           <text x="200" y="192" fill="#0B0B0B" font-size="13" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" letter-spacing="4">OSSORA</text>
           <line x1="145" y1="206" x2="255" y2="206" stroke="#E8E8E6" stroke-width="1"/>
-          <text x="200" y="230" fill="#0B0B0B" font-size="8.5" font-family="JetBrains Mono, monospace" text-anchor="middle">${producto.codigo}</text>
-          <text x="200" y="250" fill="#666666" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="middle">DESIGNED FOR GRAPPLING</text>
-          <text x="200" y="272" fill="#666666" font-size="7.5" font-family="JetBrains Mono, monospace" text-anchor="middle">LAVAR EN FRÍO 30°C</text>
-          <text x="200" y="288" fill="#666666" font-size="7.5" font-family="JetBrains Mono, monospace" text-anchor="middle">NO USAR SECADORA</text>
-          <rect x="188" y="305" width="24" height="24" rx="2" fill="#FFFFFF" stroke="#B8292F" stroke-width="1.8"/>
-          <text x="200" y="322" fill="#B8292F" font-size="14" font-weight="700" text-anchor="middle">空</text>
+          <text x="200" y="232" fill="#0B0B0B" font-size="8.5" font-family="JetBrains Mono, monospace" text-anchor="middle">${prenda.etiqueta}</text>
+          <text x="200" y="254" fill="#666666" font-size="8" font-family="JetBrains Mono, monospace" text-anchor="middle">DESIGNED FOR GRAPPLING</text>
+          <text x="200" y="276" fill="#666666" font-size="7.5" font-family="JetBrains Mono, monospace" text-anchor="middle">LAVAR EN FRÍO 30°C</text>
+          <rect x="188" y="302" width="24" height="24" rx="2" fill="#FFFFFF" stroke="#B8292F" stroke-width="1.8"/>
+          <text x="200" y="319" fill="#B8292F" font-size="14" font-weight="700" text-anchor="middle">空</text>
         `;
-      } else if (producto.tipoSilueta === "sudadera") {
-        // Silueta Sudadera (Frente o Espalda)
-        const esEspalda = indiceVista === 1;
-        dibujo = `
-          <path d="M148 102 C162 84 238 84 252 102 L318 134 L344 276 L306 286 L286 184 L286 404 L114 404 L114 184 L94 286 L56 276 L82 134 Z"
-                fill="${fill}" stroke="${stroke}" stroke-width="1.8" stroke-linejoin="round"/>
-          <path d="M152 102 Q200 134 248 102" fill="none" stroke="${stroke}" stroke-width="1.8"/>
-          ${!esEspalda ? `
-            <path d="M142 308 L258 308 L268 386 L132 386 Z" fill="none" stroke="${stroke}" stroke-width="1.4"/>
-            <g transform="translate(226, 165) scale(0.14)">
-              <circle cx="120" cy="120" r="68" fill="none" stroke="#B58E43" stroke-width="8" stroke-dasharray="58 48.8" stroke-dashoffset="29"/>
-              <path d="M 172 78 H 84 C 63 78 52 90 52 105 C 52 120 64 128 86 133 L 154 148 C 176 153 188 161 188 176 C 188 191 177 203 156 203 H 68" fill="none" stroke="${logoColor}" stroke-width="20"/>
-              <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178" fill="none" stroke="${logoColor}" stroke-width="20"/>
-            </g>
-          ` : `
-            <g transform="translate(158, 175) scale(0.35)">
-              <circle cx="120" cy="120" r="68" fill="none" stroke="#B58E43" stroke-width="7" stroke-dasharray="58 48.8" stroke-dashoffset="29"/>
-              <path d="M 172 78 H 84 C 63 78 52 90 52 105 C 52 120 64 128 86 133 L 154 148 C 176 153 188 161 188 176 C 188 191 177 203 156 203 H 68" fill="none" stroke="${logoColor}" stroke-width="18"/>
-              <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178" fill="none" stroke="${logoColor}" stroke-width="18"/>
-            </g>
-            <text x="200" y="282" fill="${logoColor}" font-size="11" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" letter-spacing="4">OSSORA</text>
-          `}
+      } else if (prenda.silueta === "sudadera") {
+        cuerpo = `
+          <path d="M148 102 C162 84 238 84 252 102 L318 134 L344 276 L306 286 L286 184 L286 404 L114 404 L114 184 L94 286 L56 276 L82 134 Z" fill="${bg}" stroke="${ln}" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M152 102 Q200 134 248 102" fill="none" stroke="${ln}" stroke-width="1.8"/>
+          ${vistaIdx === 0 ? `<path d="M142 308 L258 308 L268 386 L132 386 Z" fill="none" stroke="${ln}" stroke-width="1.4"/>` : ""}
+          <text x="200" y="220" fill="${lg}" font-size="11" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" letter-spacing="4">OSSORA</text>
         `;
-      } else if (producto.tipoSilueta === "nogi") {
-        // Silueta Conjunto No-Gi (Rashguard arriba + Short abajo)
-        const esEspalda = indiceVista === 1;
-        dibujo = `
-          <!-- Rashguard -->
-          <path d="M154 88 Q200 106 246 88 L308 114 L330 226 L296 234 L278 156 L274 268 L126 268 L122 156 L104 234 L70 226 L92 114 Z"
-                fill="${fill}" stroke="${stroke}" stroke-width="1.8" stroke-linejoin="round"/>
-          <!-- Short Técnico -->
-          <path d="M132 284 L268 284 L286 414 L212 414 L200 356 L188 414 L114 414 Z"
-                fill="${fill}" stroke="${stroke}" stroke-width="1.8" stroke-linejoin="round"/>
-          <line x1="130" y1="302" x2="270" y2="302" stroke="${stroke}" stroke-width="1.5"/>
-          ${!esEspalda ? `
-            <text x="200" y="168" fill="${logoColor}" font-size="11" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" letter-spacing="4.5">OSSORA</text>
-            <rect x="242" y="376" width="16" height="16" rx="2" fill="${fill}" stroke="#B8292F" stroke-width="1.6"/>
-            <text x="250" y="388" fill="#B8292F" font-size="10" font-weight="700" text-anchor="middle">空</text>
-          ` : `
-            <g transform="translate(166, 132) scale(0.28)">
-              <circle cx="120" cy="120" r="68" fill="none" stroke="#B58E43" stroke-width="8" stroke-dasharray="58 48.8" stroke-dashoffset="29"/>
-              <path d="M 172 78 H 84 C 63 78 52 90 52 105 C 52 120 64 128 86 133 L 154 148 C 176 153 188 161 188 176 C 188 191 177 203 156 203 H 68" fill="none" stroke="${logoColor}" stroke-width="18"/>
-              <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178" fill="none" stroke="${logoColor}" stroke-width="18"/>
-            </g>
-          `}
+      } else if (prenda.silueta === "nogi") {
+        cuerpo = `
+          <path d="M154 88 Q200 106 246 88 L308 114 L330 226 L296 234 L278 156 L274 268 L126 268 L122 156 L104 234 L70 226 L92 114 Z" fill="${bg}" stroke="${ln}" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M132 284 L268 284 L286 414 L212 414 L200 356 L188 414 L114 414 Z" fill="${bg}" stroke="${ln}" stroke-width="1.8" stroke-linejoin="round"/>
+          <line x1="130" y1="302" x2="270" y2="302" stroke="${ln}" stroke-width="1.5"/>
+          <text x="200" y="172" fill="${lg}" font-size="11" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" letter-spacing="4">OSSORA</text>
         `;
       } else {
-        // Silueta Camiseta (Frente o Espalda)
-        const esEspalda = indiceVista === 1;
-        dibujo = `
-          <path d="M152 102 Q200 126 248 102 L326 136 L304 218 L276 206 L276 404 L124 404 L124 206 L96 218 L74 136 Z"
-                fill="${fill}" stroke="${stroke}" stroke-width="1.8" stroke-linejoin="round"/>
-          <path d="M152 102 Q200 126 248 102" fill="none" stroke="${stroke}" stroke-width="3"/>
-          ${!esEspalda ? `
-            <g transform="translate(222, 168) scale(0.14)">
-              <circle cx="120" cy="120" r="68" fill="none" stroke="#B58E43" stroke-width="8" stroke-dasharray="58 48.8" stroke-dashoffset="29"/>
-              <path d="M 172 78 H 84 C 63 78 52 90 52 105 C 52 120 64 128 86 133 L 154 148 C 176 153 188 161 188 176 C 188 191 177 203 156 203 H 68" fill="none" stroke="${logoColor}" stroke-width="20"/>
-              <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178" fill="none" stroke="${logoColor}" stroke-width="20"/>
-            </g>
-          ` : `
-            <g transform="translate(158, 165) scale(0.35)">
-              <circle cx="120" cy="120" r="68" fill="none" stroke="#B58E43" stroke-width="7" stroke-dasharray="58 48.8" stroke-dashoffset="29"/>
-              <path d="M 172 78 H 84 C 63 78 52 90 52 105 C 52 120 64 128 86 133 L 154 148 C 176 153 188 161 188 176 C 188 191 177 203 156 203 H 68" fill="none" stroke="${logoColor}" stroke-width="18"/>
-              <path d="M 154 62 C 154 41 139 30 120 30 C 101 30 86 41 86 62 C 86 86 103 101 120 115 C 137 129 154 144 154 178 C 154 199 139 210 120 210 C 101 210 86 199 86 178" fill="none" stroke="${logoColor}" stroke-width="18"/>
-            </g>
-            <text x="200" y="274" fill="${logoColor}" font-size="11" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" letter-spacing="4">OSSORA</text>
-          `}
+        cuerpo = `
+          <path d="M152 102 Q200 126 248 102 L326 136 L304 218 L276 206 L276 404 L124 404 L124 206 L96 218 L74 136 Z" fill="${bg}" stroke="${ln}" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M152 102 Q200 126 248 102" fill="none" stroke="${ln}" stroke-width="3"/>
+          <text x="200" y="218" fill="${lg}" font-size="11" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle" letter-spacing="4">OSSORA</text>
         `;
       }
 
       return `
         <svg viewBox="0 0 400 500" class="w-full h-full vista-activa select-none" xmlns="http://www.w3.org/2000/svg">
           <rect width="400" height="500" fill="#F6F6F5"/>
-          ${dibujo}
-          <text x="200" y="468" fill="#666666" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="middle" letter-spacing="2.2">${etiqueta}</text>
+          ${cuerpo}
+          <text x="200" y="468" fill="#666666" font-size="9" font-family="JetBrains Mono, monospace" text-anchor="middle" letter-spacing="2.2">${pie}</text>
         </svg>
       `;
     }
 
-    // Devuelve las 5 vistas de una prenda (tus fotos reales si existen, o las 5 vistas SVG de estudio)
-    function obtenerVistasPrenda(producto) {
-      const vistas = [];
-      for (let i = 0; i < 5; i++) {
-        const rutaReal = producto.fotos && producto.fotos[i] ? producto.fotos[i].trim() : "";
-        if (rutaReal) {
-          vistas.push({ tipo: "imagen", src: rutaReal, indice: i });
-        } else {
-          vistas.push({ tipo: "svg", html: crearVistaEstudioSVG(producto, i), indice: i });
-        }
+    // Si una imagen no existe aún en la carpeta, la sustituye automáticamente por el boceto
+    function reemplazarPorEstudio(imgElemento, prendaId, vistaIdx) {
+      const prenda = PRENDAS.find((p) => p.id === prendaId);
+      if (prenda && imgElemento) {
+        imgElemento.outerHTML = generarBocetoEstudio(prenda, vistaIdx);
       }
-      return vistas;
     }
 
-    // Renderiza una vista individual (con fallback automático si la foto aún no está subida)
-    function renderizarHTMLVista(producto, indiceVista, esMiniatura = false) {
-      const vistas = obtenerVistasPrenda(producto);
-      const vista = vistas[indiceVista] || vistas[0];
-      const svgRespaldo = crearVistaEstudioSVG(producto, indiceVista);
-
-      if (vista.tipo === "imagen") {
-        const claseImg = esMiniatura
-          ? "w-full h-full object-cover"
-          : "w-full h-full object-cover vista-activa cursor-zoom-in";
-        return `
-          <img src="${vista.src}" alt="${producto.nombre} - Vista ${indiceVista + 1}" class="${claseImg}"
-               onerror="this.outerHTML = decodeURIComponent('${encodeURIComponent(svgRespaldo)}')">
-        `;
+    // Devuelve el HTML de una foto (imagen real si tiene ruta, o boceto si está vacía)
+    function obtenerHTMLVista(prenda, vistaIdx, esMiniatura) {
+      const ruta = prenda.fotos && prenda.fotos[vistaIdx] ? prenda.fotos[vistaIdx].trim() : "";
+      if (ruta !== "") {
+        const clase = esMiniatura ? "w-full h-full object-cover" : "w-full h-full object-cover vista-activa cursor-zoom-in";
+        return `<img src="${ruta}" alt="${prenda.nombre}" class="${clase}" onerror="reemplazarPorEstudio(this, '${prenda.id}', ${vistaIdx})">`;
       }
-      return svgRespaldo;
+      return generarBocetoEstudio(prenda, vistaIdx);
     }
 
-    // Dibuja todas las tarjetas de producto en el catálogo
-    function renderizarCatalogo() {
-      const grid = document.getElementById("grid-productos");
-      grid.innerHTML = CATALOGO_PRENDAS.map((producto) => {
-        const indiceActivo = estadoGaleria[producto.id] || 0;
-        const tallaSel = tallaActiva[producto.id];
+    // Dibuja las 7 tarjetas en la página
+    function pintarCatalogo() {
+      const contenedor = document.getElementById("grid-productos");
+      contenedor.innerHTML = PRENDAS.map((prenda) => {
+        const idxActivo = fotoActualPorPrenda[prenda.id] || 0;
+        const tallaSel = tallaPorPrenda[prenda.id];
 
-        const miniaturasHTML = [0, 1, 2, 3, 4].map((idx) => `
-          <button type="button"
-                  onclick="cambiarFotoPrenda('${producto.id}', ${idx})"
-                  id="thumb-${producto.id}-${idx}"
-                  class="aspect-[4/5] border ${idx === indiceActivo ? 'border-[#0B0B0B] ring-1 ring-[#0B0B0B]' : 'border-[#E8E8E6] opacity-70 hover:opacity-100'} bg-[#F6F6F5] overflow-hidden transition-all focus:outline-none"
-                  aria-label="Ver foto ${idx + 1} de ${producto.nombre}">
-            ${renderizarHTMLVista(producto, idx, true)}
+        const miniaturas = [0, 1, 2, 3, 4].map((i) => `
+          <button type="button" onclick="cambiarFoto('${prenda.id}', ${i})" id="thumb-${prenda.id}-${i}"
+                  class="aspect-[4/5] border ${i === idxActivo ? "border-[#0B0B0B] ring-1 ring-[#0B0B0B]" : "border-[#E8E8E6] opacity-70 hover:opacity-100"} bg-[#F6F6F5] overflow-hidden transition-all focus:outline-none">
+            ${obtenerHTMLVista(prenda, i, true)}
           </button>
         `).join("");
 
-        const tallasHTML = producto.tallas.map((talla) => `
-          <button type="button"
-                  onclick="seleccionarTalla('${producto.id}', '${talla}')"
-                  id="talla-${producto.id}-${talla}"
-                  class="h-9 border font-tecnica text-xs font-medium transition-colors ${talla === tallaSel ? 'bg-[#0B0B0B] text-white border-[#0B0B0B]' : 'bg-white text-[#0B0B0B] border-[#E8E8E6] hover:border-[#0B0B0B]'}">
-            ${talla}
+        const botonesTalla = prenda.tallas.map((t) => `
+          <button type="button" onclick="elegirTalla('${prenda.id}', '${t}')" id="talla-${prenda.id}-${t}"
+                  class="h-9 border font-tecnica text-xs font-medium transition-colors ${t === tallaSel ? "bg-[#0B0B0B] text-white border-[#0B0B0B]" : "bg-white text-[#0B0B0B] border-[#E8E8E6] hover:border-[#0B0B0B]"}">
+            ${t}
           </button>
         `).join("");
 
         return `
           <article class="bg-white border border-[#E8E8E6] flex flex-col justify-between group">
             <div>
-              <!-- Marco vertical 4:5 con flechas y contador -->
-              <div class="marco-4-5 border-b border-[#E8E8E6]"
-                   ontouchstart="iniciarSwipe(event, '${producto.id}')"
-                   ontouchend="terminarSwipe(event, '${producto.id}')">
-                
-                <div id="visor-${producto.id}" onclick="abrirLightbox('${producto.id}')" class="w-full h-full cursor-zoom-in">
-                  ${renderizarHTMLVista(producto, indiceActivo, false)}
+              <div class="marco-4-5 border-b border-[#E8E8E6]" ontouchstart="tocarInicio(event)" ontouchend="tocarFin(event, '${prenda.id}')">
+                <div id="visor-${prenda.id}" onclick="abrirLightbox('${prenda.id}')" class="w-full h-full cursor-zoom-in">
+                  ${obtenerHTMLVista(prenda, idxActivo, false)}
                 </div>
 
-                <!-- Contador superior izquierdo -->
-                <span id="contador-foto-${producto.id}" class="font-tecnica text-[10px] tracking-[0.16em] bg-white/95 border border-[#E8E8E6] px-2.5 py-1 text-[#0B0B0B] absolute top-3 left-3 pointer-events-none">
-                  0${indiceActivo + 1} / 05
+                <span id="contador-${prenda.id}" class="font-tecnica text-[10px] tracking-[0.16em] bg-white/95 border border-[#E8E8E6] px-2.5 py-1 text-[#0B0B0B] absolute top-3 left-3 pointer-events-none">
+                  0${idxActivo + 1} / 05
                 </span>
 
-                <!-- Flechas laterales -->
-                <button type="button" onclick="navegarFotoPrenda('${producto.id}', -1)" class="w-8 h-8 bg-white/95 border border-[#E8E8E6] hover:border-[#0B0B0B] text-[#0B0B0B] flex items-center justify-center absolute left-3 top-1/2 -translate-y-1/2 opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity" aria-label="Foto anterior">
+                <button type="button" onclick="moverFoto('${prenda.id}', -1)" class="w-8 h-8 bg-white/95 border border-[#E8E8E6] hover:border-[#0B0B0B] text-[#0B0B0B] flex items-center justify-center absolute left-3 top-1/2 -translate-y-1/2 opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity" aria-label="Anterior">
                   <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 19l-7-7 7-7"></path></svg>
                 </button>
-                <button type="button" onclick="navegarFotoPrenda('${producto.id}', 1)" class="w-8 h-8 bg-white/95 border border-[#E8E8E6] hover:border-[#0B0B0B] text-[#0B0B0B] flex items-center justify-center absolute right-3 top-1/2 -translate-y-1/2 opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity" aria-label="Foto siguiente">
+                <button type="button" onclick="moverFoto('${prenda.id}', 1)" class="w-8 h-8 bg-white/95 border border-[#E8E8E6] hover:border-[#0B0B0B] text-[#0B0B0B] flex items-center justify-center absolute right-3 top-1/2 -translate-y-1/2 opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity" aria-label="Siguiente">
                   <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M9 5l7 7-7 7"></path></svg>
                 </button>
               </div>
 
-              <!-- Tira de 5 miniaturas 4:5 -->
               <div class="grid grid-cols-5 gap-1.5 p-2.5 bg-white border-b border-[#E8E8E6]">
-                ${miniaturasHTML}
+                ${miniaturas}
               </div>
 
-              <!-- Información de la prenda -->
               <div class="p-6 space-y-3">
                 <div class="flex items-center justify-between gap-2">
-                  <span class="font-tecnica text-[10px] uppercase tracking-[0.18em] text-[#B58E43] font-semibold">${producto.codigo}</span>
-                  <span class="font-tecnica text-sm font-semibold text-[#0B0B0B]">${formatearPrecio(producto.precio)}</span>
+                  <span class="font-tecnica text-[10px] uppercase tracking-[0.18em] text-[#B58E43] font-semibold">${prenda.etiqueta}</span>
+                  <span class="font-tecnica text-sm font-semibold text-[#0B0B0B]">${formatearEuros(prenda.precio)}</span>
                 </div>
-                <h3 class="font-titulo text-lg font-bold text-[#0B0B0B] leading-snug">${producto.nombre}</h3>
-                <p class="font-tecnica text-[11px] text-[#666666]">${producto.subtitulo}</p>
-                <p class="text-xs text-[#666666] font-light leading-relaxed pt-1">${producto.descripcion}</p>
+                <h3 class="font-titulo text-lg font-bold text-[#0B0B0B] leading-snug">${prenda.nombre}</h3>
+                <p class="font-tecnica text-[11px] text-[#666666]">${prenda.tejido}</p>
+                <p class="text-xs text-[#666666] font-light leading-relaxed pt-1">${prenda.descripcion}</p>
               </div>
             </div>
 
-            <!-- Selector de talla y botones de acción WhatsApp -->
             <div class="px-6 pb-6 pt-2 space-y-3">
               <div>
                 <div class="flex items-center justify-between mb-2">
@@ -1046,16 +873,16 @@
                   <a href="#guia-tallas" class="font-tecnica text-[10px] underline text-[#666666] hover:text-[#0B0B0B]">Ver medidas</a>
                 </div>
                 <div class="grid grid-cols-4 gap-2">
-                  ${tallasHTML}
+                  ${botonesTalla}
                 </div>
               </div>
 
-              <button type="button" onclick="pedirPrendaWhatsapp('${producto.id}')" class="w-full py-3.5 bg-[#0B0B0B] hover:bg-[#222222] text-white font-titulo font-semibold text-[11px] uppercase tracking-[0.2em] transition-colors flex items-center justify-center gap-2">
-                <svg class="w-3.5 h-3.5"><use href="#icono-whatsapp"></use></svg>
+              <button type="button" onclick="pedirPorWhatsapp('${prenda.id}')" class="w-full py-3.5 bg-[#0B0B0B] hover:bg-[#222222] text-white font-titulo font-semibold text-[11px] uppercase tracking-[0.2em] transition-colors flex items-center justify-center gap-2">
+                <svg viewBox="0 0 24 24" class="w-3.5 h-3.5"><use href="#icono-whatsapp"></use></svg>
                 <span>Pedir por WhatsApp</span>
               </button>
 
-              <button type="button" onclick="agregarAConsulta('${producto.id}')" class="w-full py-2.5 bg-white border border-[#E8E8E6] hover:border-[#0B0B0B] text-[#0B0B0B] font-tecnica text-[10px] uppercase tracking-[0.16em] transition-colors">
+              <button type="button" onclick="agregarConsulta('${prenda.id}')" class="w-full py-2.5 bg-white border border-[#E8E8E6] hover:border-[#0B0B0B] text-[#0B0B0B] font-tecnica text-[10px] uppercase tracking-[0.16em] transition-colors">
                 + Añadir a consulta múltiple
               </button>
             </div>
@@ -1064,136 +891,109 @@
       }).join("");
     }
 
-    // Cambiar foto activa de una tarjeta
-    function cambiarFotoPrenda(productoId, nuevoIndice) {
-      const producto = CATALOGO_PRENDAS.find((p) => p.id === productoId);
-      if (!producto) return;
+    function cambiarFoto(prendaId, nuevoIdx) {
+      const prenda = PRENDAS.find((p) => p.id === prendaId);
+      if (!prenda) return;
+      const idx = (nuevoIdx + 5) % 5;
+      fotoActualPorPrenda[prendaId] = idx;
 
-      const indice = (nuevoIndice + 5) % 5;
-      estadoGaleria[productoId] = indice;
-
-      const visor = document.getElementById(`visor-${productoId}`);
-      const contador = document.getElementById(`contador-foto-${productoId}`);
-      if (visor) visor.innerHTML = renderizarHTMLVista(producto, indice, false);
-      if (contador) contador.textContent = `0${indice + 1} / 05`;
+      const visor = document.getElementById("visor-" + prendaId);
+      const contador = document.getElementById("contador-" + prendaId);
+      if (visor) visor.innerHTML = obtenerHTMLVista(prenda, idx, false);
+      if (contador) contador.textContent = "0" + (idx + 1) + " / 05";
 
       for (let i = 0; i < 5; i++) {
-        const thumb = document.getElementById(`thumb-${productoId}-${i}`);
+        const thumb = document.getElementById("thumb-" + prendaId + "-" + i);
         if (thumb) {
-          if (i === indice) {
-            thumb.classList.add("border-[#0B0B0B]", "ring-1", "ring-[#0B0B0B]");
-            thumb.classList.remove("border-[#E8E8E6]", "opacity-70");
-          } else {
-            thumb.classList.remove("border-[#0B0B0B]", "ring-1", "ring-[#0B0B0B]");
-            thumb.classList.add("border-[#E8E8E6]", "opacity-70");
-          }
+          thumb.className = "aspect-[4/5] border " +
+            (i === idx ? "border-[#0B0B0B] ring-1 ring-[#0B0B0B]" : "border-[#E8E8E6] opacity-70 hover:opacity-100") +
+            " bg-[#F6F6F5] overflow-hidden transition-all focus:outline-none";
         }
       }
     }
 
-    function navegarFotoPrenda(productoId, delta) {
-      const actual = estadoGaleria[productoId] || 0;
-      cambiarFotoPrenda(productoId, actual + delta);
+    function moverFoto(prendaId, paso) {
+      cambiarFoto(prendaId, (fotoActualPorPrenda[prendaId] || 0) + paso);
     }
 
-    // Soporte táctil (swipe) en móvil para cambiar entre las 5 fotos
-    let toqueInicioX = 0;
-    function iniciarSwipe(evento, productoId) {
-      toqueInicioX = evento.changedTouches[0].screenX;
-    }
-    function terminarSwipe(evento, productoId) {
-      const diferencia = evento.changedTouches[0].screenX - toqueInicioX;
-      if (Math.abs(diferencia) > 40) {
-        navegarFotoPrenda(productoId, diferencia < 0 ? 1 : -1);
-      }
+    let inicioX = 0;
+    function tocarInicio(e) { inicioX = e.changedTouches[0].screenX; }
+    function tocarFin(e, prendaId) {
+      const diff = e.changedTouches[0].screenX - inicioX;
+      if (Math.abs(diff) > 40) moverFoto(prendaId, diff < 0 ? 1 : -1);
     }
 
-    // Selección de talla por tarjeta
-    function seleccionarTalla(productoId, talla) {
-      tallaActiva[productoId] = talla;
-      const producto = CATALOGO_PRENDAS.find((p) => p.id === productoId);
-      if (!producto) return;
-
-      producto.tallas.forEach((t) => {
-        const btn = document.getElementById(`talla-${productoId}-${t}`);
+    function elegirTalla(prendaId, talla) {
+      tallaPorPrenda[prendaId] = talla;
+      const prenda = PRENDAS.find((p) => p.id === prendaId);
+      if (!prenda) return;
+      prenda.tallas.forEach((t) => {
+        const btn = document.getElementById("talla-" + prendaId + "-" + t);
         if (btn) {
-          if (t === talla) {
-            btn.className = "h-9 border font-tecnica text-xs font-medium transition-colors bg-[#0B0B0B] text-white border-[#0B0B0B]";
-          } else {
-            btn.className = "h-9 border font-tecnica text-xs font-medium transition-colors bg-white text-[#0B0B0B] border-[#E8E8E6] hover:border-[#0B0B0B]";
-          }
+          btn.className = "h-9 border font-tecnica text-xs font-medium transition-colors " +
+            (t === talla ? "bg-[#0B0B0B] text-white border-[#0B0B0B]" : "bg-white text-[#0B0B0B] border-[#E8E8E6] hover:border-[#0B0B0B]");
         }
       });
     }
 
-    // Enlace oficial de WhatsApp (https://wa.me/...)
-    function abrirEnlaceWhatsapp(mensaje) {
-      const numeroLimpio = CONFIGURACION_OSSORA.telefonoWhatsapp.replace(/\D/g, "");
-      const url = `https://wa.me/${numeroLimpio}?text=${encodeURIComponent(mensaje)}`;
+    // Funciones de WhatsApp
+    function abrirWhatsapp(texto) {
+      const telefono = CONFIGURACION.telefonoWhatsapp.replace(/\D/g, "");
+      const url = "https://wa.me/" + telefono + "?text=" + encodeURIComponent(texto);
       window.open(url, "_blank", "noopener,noreferrer");
     }
 
     function consultarWhatsappGeneral() {
-      abrirEnlaceWhatsapp(CONFIGURACION_OSSORA.mensajeGeneralWhatsapp);
+      abrirWhatsapp(CONFIGURACION.mensajeGeneral);
     }
 
-    function pedirPrendaWhatsapp(productoId) {
-      const producto = CATALOGO_PRENDAS.find((p) => p.id === productoId);
-      if (!producto) return;
-      const talla = tallaActiva[productoId];
-      const mensaje = `Hola OSSORA, me gustaría pedir esta prenda:
-
-• Prenda: ${producto.nombre}
-• Talla: ${talla}
-• Precio: ${formatearPrecio(producto.precio)}
-
-¿Me confirmáis disponibilidad y envío?`;
-      abrirEnlaceWhatsapp(mensaje);
+    function pedirPorWhatsapp(prendaId) {
+      const prenda = PRENDAS.find((p) => p.id === prendaId);
+      if (!prenda) return;
+      const talla = tallaPorPrenda[prendaId];
+      const texto = "Hola OSSORA, me gustaría pedir esta prenda:\n\n" +
+                    "• Prenda: " + prenda.nombre + "\n" +
+                    "• Talla: " + talla + "\n" +
+                    "• Precio: " + formatearEuros(prenda.precio) + "\n\n" +
+                    "¿Me confirmáis disponibilidad y envío?";
+      abrirWhatsapp(texto);
     }
 
-    // Lógica de consulta múltiple
-    function agregarAConsulta(productoId) {
-      const producto = CATALOGO_PRENDAS.find((p) => p.id === productoId);
-      if (!producto) return;
-      const talla = tallaActiva[productoId];
-
-      const existente = listaConsulta.find((item) => item.id === productoId && item.talla === talla);
-      if (existente) {
-        existente.cantidad += 1;
+    // Consulta múltiple
+    function agregarConsulta(prendaId) {
+      const prenda = PRENDAS.find((p) => p.id === prendaId);
+      if (!prenda) return;
+      const talla = tallaPorPrenda[prendaId];
+      const yaExiste = bolsaConsulta.find((x) => x.id === prendaId && x.talla === talla);
+      if (yaExiste) {
+        yaExiste.cantidad += 1;
       } else {
-        listaConsulta.push({
-          id: producto.id,
-          nombre: producto.nombre,
-          precio: producto.precio,
-          talla: talla,
-          cantidad: 1
-        });
+        bolsaConsulta.push({ id: prenda.id, nombre: prenda.nombre, precio: prenda.precio, talla: talla, cantidad: 1 });
       }
-
-      actualizarPanelConsulta();
+      pintarConsulta();
       abrirPanelConsulta();
     }
 
-    function eliminarDeConsulta(indice) {
-      listaConsulta.splice(indice, 1);
-      actualizarPanelConsulta();
+    function quitarConsulta(idx) {
+      bolsaConsulta.splice(idx, 1);
+      pintarConsulta();
     }
 
-    function actualizarPanelConsulta() {
-      const contadorEl = document.getElementById("contador-consulta");
-      const listaEl = document.getElementById("lista-consulta");
+    function pintarConsulta() {
+      const contador = document.getElementById("contador-consulta");
+      const lista = document.getElementById("lista-consulta");
       const totalEl = document.getElementById("total-consulta");
       const btnEnviar = document.getElementById("boton-enviar-consulta");
 
-      const totalUnidades = listaConsulta.reduce((acc, item) => acc + item.cantidad, 0);
-      const importeTotal = listaConsulta.reduce((acc, item) => acc + item.precio * item.cantidad, 0);
+      const unidades = bolsaConsulta.reduce((suma, x) => suma + x.cantidad, 0);
+      const importe = bolsaConsulta.reduce((suma, x) => suma + x.precio * x.cantidad, 0);
 
-      contadorEl.textContent = totalUnidades;
-      totalEl.textContent = formatearPrecio(importeTotal);
-      btnEnviar.disabled = listaConsulta.length === 0;
+      contador.textContent = unidades;
+      totalEl.textContent = formatearEuros(importe);
+      btnEnviar.disabled = bolsaConsulta.length === 0;
 
-      if (listaConsulta.length === 0) {
-        listaEl.innerHTML = `
+      if (bolsaConsulta.length === 0) {
+        lista.innerHTML = `
           <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
             <p class="font-titulo text-xs font-bold uppercase tracking-[0.16em] text-[#0B0B0B]">Tu consulta está vacía</p>
             <p class="text-xs text-[#666666] font-light mt-2 leading-relaxed">
@@ -1204,13 +1004,13 @@
         return;
       }
 
-      listaEl.innerHTML = listaConsulta.map((item, idx) => `
+      lista.innerHTML = bolsaConsulta.map((item, idx) => `
         <div class="border border-[#E8E8E6] p-4 flex items-center justify-between gap-3 bg-white">
           <div>
             <h4 class="font-titulo text-xs font-bold text-[#0B0B0B]">${item.nombre}</h4>
-            <p class="font-tecnica text-[11px] text-[#666666] mt-1">Talla: ${item.talla} · Cant: ${item.cantidad} · ${formatearPrecio(item.precio * item.cantidad)}</p>
+            <p class="font-tecnica text-[11px] text-[#666666] mt-1">Talla: ${item.talla} · Cant: ${item.cantidad} · ${formatearEuros(item.precio * item.cantidad)}</p>
           </div>
-          <button type="button" onclick="eliminarDeConsulta(${idx})" class="text-[11px] font-tecnica underline text-[#666666] hover:text-[#B8292F]">
+          <button type="button" onclick="quitarConsulta(${idx})" class="text-[11px] font-tecnica underline text-[#666666] hover:text-[#B8292F]">
             Quitar
           </button>
         </div>
@@ -1218,21 +1018,15 @@
     }
 
     function enviarConsultaPorWhatsapp() {
-      if (listaConsulta.length === 0) return;
-      const lineas = listaConsulta.map((item) => `• ${item.cantidad}x ${item.nombre} (Talla ${item.talla}) — ${formatearPrecio(item.precio * item.cantidad)}`).join("
-");
-      const total = listaConsulta.reduce((acc, item) => acc + item.precio * item.cantidad, 0);
-      const mensaje = `Hola OSSORA, me gustaría consultar disponibilidad para este pedido:
-
-${lineas}
-
-Total estimado: ${formatearPrecio(total)}
-
-Gracias.`;
-      abrirEnlaceWhatsapp(mensaje);
+      if (bolsaConsulta.length === 0) return;
+      const lineas = bolsaConsulta.map((item) => "• " + item.cantidad + "x " + item.nombre + " (Talla " + item.talla + ") — " + formatearEuros(item.precio * item.cantidad)).join("\n");
+      const total = bolsaConsulta.reduce((suma, item) => suma + item.precio * item.cantidad, 0);
+      const texto = "Hola OSSORA, me gustaría consultar disponibilidad para este pedido:\n\n" +
+                    lineas + "\n\n" +
+                    "Total estimado: " + formatearEuros(total) + "\n\nGracias.";
+      abrirWhatsapp(texto);
     }
 
-    // Controles de paneles y modales
     function abrirPanelConsulta() {
       document.getElementById("fondo-consulta").classList.remove("hidden");
       document.getElementById("panel-consulta").classList.remove("translate-x-full");
@@ -1241,8 +1035,7 @@ Gracias.`;
     function alternarPanelConsulta() {
       const panel = document.getElementById("panel-consulta");
       const fondo = document.getElementById("fondo-consulta");
-      const cerrado = panel.classList.contains("translate-x-full");
-      if (cerrado) {
+      if (panel.classList.contains("translate-x-full")) {
         abrirPanelConsulta();
       } else {
         fondo.classList.add("hidden");
@@ -1255,11 +1048,11 @@ Gracias.`;
     }
 
     // Lightbox a pantalla completa
-    function abrirLightbox(productoId) {
-      const producto = CATALOGO_PRENDAS.find((p) => p.id === productoId);
-      if (!producto) return;
-      lightboxActual = { productoId, indice: estadoGaleria[productoId] || 0 };
-      actualizarLightbox();
+    function abrirLightbox(prendaId) {
+      const prenda = PRENDAS.find((p) => p.id === prendaId);
+      if (!prenda) return;
+      estadoLightbox = { id: prendaId, indice: fotoActualPorPrenda[prendaId] || 0 };
+      pintarLightbox();
       const modal = document.getElementById("modal-lightbox");
       modal.classList.remove("hidden");
       modal.classList.add("flex");
@@ -1271,35 +1064,59 @@ Gracias.`;
       modal.classList.remove("flex");
     }
 
-    function navegarLightbox(delta) {
-      if (!lightboxActual.productoId) return;
-      lightboxActual.indice = (lightboxActual.indice + delta + 5) % 5;
-      cambiarFotoPrenda(lightboxActual.productoId, lightboxActual.indice);
-      actualizarLightbox();
+    function navegarLightbox(paso) {
+      if (!estadoLightbox.id) return;
+      estadoLightbox.indice = (estadoLightbox.indice + paso + 5) % 5;
+      cambiarFoto(estadoLightbox.id, estadoLightbox.indice);
+      pintarLightbox();
     }
 
-    function actualizarLightbox() {
-      const producto = CATALOGO_PRENDAS.find((p) => p.id === lightboxActual.productoId);
-      if (!producto) return;
+    function pintarLightbox() {
+      const prenda = PRENDAS.find((p) => p.id === estadoLightbox.id);
+      if (!prenda) return;
+      document.getElementById("lightbox-contador").textContent = "0" + (estadoLightbox.indice + 1) + " / 05";
+      document.getElementById("lightbox-titulo").textContent = prenda.nombre + " — " + formatearEuros(prenda.precio);
+      document.getElementById("lightbox-contenido").innerHTML = obtenerHTMLVista(prenda, estadoLightbox.indice, false);
 
-      document.getElementById("lightbox-contador").textContent = `0${lightboxActual.indice + 1} / 05`;
-      document.getElementById("lightbox-titulo").textContent = `${producto.nombre} — ${formatearPrecio(producto.precio)}`;
-      document.getElementById("lightbox-contenido").innerHTML = renderizarHTMLVista(producto, lightboxActual.indice, false);
-
-      document.getElementById("lightbox-miniaturas").innerHTML = [0, 1, 2, 3, 4].map((idx) => `
-        <button type="button" onclick="lightboxActual.indice = ${idx}; cambiarFotoPrenda('${producto.id}', ${idx}); actualizarLightbox();"
-                class="w-12 aspect-[4/5] border ${idx === lightboxActual.indice ? 'border-[#0B0B0B] ring-1 ring-[#0B0B0B]' : 'border-[#E8E8E6] opacity-60 hover:opacity-100'} overflow-hidden bg-[#F6F6F5]">
-          ${renderizarHTMLVista(producto, idx, true)}
+      document.getElementById("lightbox-miniaturas").innerHTML = [0, 1, 2, 3, 4].map((i) => `
+        <button type="button" onclick="estadoLightbox.indice = ${i}; cambiarFoto('${prenda.id}', ${i}); pintarLightbox();"
+                class="w-12 aspect-[4/5] border ${i === estadoLightbox.indice ? "border-[#0B0B0B] ring-1 ring-[#0B0B0B]" : "border-[#E8E8E6] opacity-60 hover:opacity-100"} overflow-hidden bg-[#F6F6F5]">
+          ${obtenerHTMLVista(prenda, i, true)}
         </button>
       `).join("");
     }
 
-    // Modales legales
-    function abrirModalLegal(clave) {
-      const info = TEXTOS_LEGALES[clave];
-      if (!info) return;
-      document.getElementById("legal-titulo").textContent = info.titulo;
-      document.getElementById("legal-cuerpo").innerHTML = info.contenido;
+    // Textos legales construidos automáticamente desde DATOS_LEGALES
+    function abrirModalLegal(tipo) {
+      const tituloEl = document.getElementById("legal-titulo");
+      const cuerpoEl = document.getElementById("legal-cuerpo");
+
+      if (tipo === "aviso") {
+        tituloEl.textContent = "Aviso Legal (LSSI-CE)";
+        cuerpoEl.innerHTML = `
+          <p><strong class="text-[#0B0B0B]">Titular de la web:</strong> ${DATOS_LEGALES.titular}</p>
+          <p><strong class="text-[#0B0B0B]">NIF / CIF:</strong> ${DATOS_LEGALES.nif}</p>
+          <p><strong class="text-[#0B0B0B]">Domicilio fiscal:</strong> ${DATOS_LEGALES.direccion}</p>
+          <p><strong class="text-[#0B0B0B]">Correo electrónico de contacto:</strong> ${DATOS_LEGALES.email}</p>
+          <p>Este sitio web tiene carácter informativo y de catálogo comercial para la marca <strong>OSSORA</strong>. Todas las solicitudes de pedido se gestionan de forma personalizada vía WhatsApp.</p>
+        `;
+      } else if (tipo === "privacidad") {
+        tituloEl.textContent = "Política de Privacidad (RGPD)";
+        cuerpoEl.innerHTML = `
+          <p><strong class="text-[#0B0B0B]">Responsable del tratamiento:</strong> ${DATOS_LEGALES.titular}, con NIF ${DATOS_LEGALES.nif}.</p>
+          <p><strong class="text-[#0B0B0B]">Finalidad:</strong> Atender tus consultas sobre prendas, disponibilidad de tallas y gestionar el envío y facturación de los pedidos solicitados voluntariamente a través de WhatsApp.</p>
+          <p><strong class="text-[#0B0B0B]">Derechos:</strong> Puedes ejercer tus derechos de acceso, rectificación, supresión y oposición escribiendo a ${DATOS_LEGALES.email}. Esta web no utiliza cookies publicitarias ni rastreadores de terceros.</p>
+        `;
+      } else {
+        tituloEl.textContent = "Condiciones de Pedido, Envíos y Devoluciones";
+        cuerpoEl.innerHTML = `
+          <p><strong class="text-[#0B0B0B]">1. Proceso de pedido:</strong> Selecciona la prenda y talla en el catálogo y pulsa en <em>Pedir por WhatsApp</em>. Confirmaremos disponibilidad en stock e importe total con envío antes de preparar el paquete.</p>
+          <p><strong class="text-[#0B0B0B]">2. Precios e impuestos:</strong> Todos los precios mostrados incluyen el 21 % de IVA aplicable en España.</p>
+          <p><strong class="text-[#0B0B0B]">3. Envíos:</strong> Entregas en Península en 24–48 horas laborables.</p>
+          <p><strong class="text-[#0B0B0B]">4. Derecho de desistimiento (14 días naturales):</strong> Conforme a la normativa española, dispones de <strong>14 días naturales</strong> desde la recepción del pedido para solicitar un cambio de talla o devolución, siempre que la prenda no haya sido usada ni lavada y conserve su etiquetado original.</p>
+        `;
+      }
+
       const modal = document.getElementById("modal-legal");
       modal.classList.remove("hidden");
       modal.classList.add("flex");
@@ -1311,20 +1128,14 @@ Gracias.`;
       modal.classList.remove("flex");
     }
 
-    // Tecla ESC y flechas en Lightbox
     document.addEventListener("keydown", (e) => {
-      const lightboxAbierto = !document.getElementById("modal-lightbox").classList.contains("hidden");
-      if (e.key === "Escape") {
-        cerrarLightbox();
-        cerrarModalLegal();
-      } else if (lightboxAbierto && e.key === "ArrowLeft") {
-        navegarLightbox(-1);
-      } else if (lightboxAbierto && e.key === "ArrowRight") {
-        navegarLightbox(1);
-      }
+      const abierto = !document.getElementById("modal-lightbox").classList.contains("hidden");
+      if (e.key === "Escape") { cerrarLightbox(); cerrarModalLegal(); }
+      if (abierto && e.key === "ArrowLeft") navegarLightbox(-1);
+      if (abierto && e.key === "ArrowRight") navegarLightbox(1);
     });
 
-    function formatearPrecio(valor) {
+    function formatearEuros(valor) {
       return valor.toFixed(2).replace(".", ",") + " €";
     }
   </script>
